@@ -70,7 +70,7 @@ The arguments provided with each location are those that will bring the player _
 
 ## Hyrule
 
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Destination Scene | Destination UNQ |
+| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Outside Link's House | 20 | 5 | 2 | 0 | 4 | 4 | 832 | 802 | 0 | 0 | 0 | 26 | 0 | 0.0 | FieldLight 27 | 68 |
 | Southern Ruins Pillar | 20 | 5 | 8 | 0 | 4 | 4 | 856 | 826 | 0 | 0 | 0 | 32 | 0 | 0.0 | FieldLight 33 | 298 |
@@ -103,7 +103,7 @@ The arguments provided with each location are those that will bring the player _
 
 ## Lorule
 
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Destination Scene | Destination UNQ |
+| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Outside Vacant House | 20 | 5 | 1 | 0 | 4 | 4 | 802 | 832 | 0 | 0 | 1 | 26 | 0 | 0.0 | FieldDark 27 | 57 |
 | Southern Ruins Pillar | 20 | 5 | 7 | 0 | 4 | 4 | 826 | 856 | 0 | 0 | 1 | 32 | 0 | 0.0 | FieldDark 33 | 216 |
