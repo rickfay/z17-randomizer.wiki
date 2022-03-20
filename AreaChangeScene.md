@@ -1,4 +1,5 @@
-**ID: 0x08**
+| ID | 0x08 |
+| --- | --- |
 
 This object changes the game scene when Link comes in contact with it. Multiple types of scene transition are controlled by this object, including bridging adjacent areas on the overworld, load new areas e.g. by entering a cave/house, or entering portals while merged to transition between Hyrule and Lorule.
 
