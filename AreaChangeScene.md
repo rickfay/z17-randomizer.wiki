@@ -43,7 +43,7 @@ Examples:
 * arg10=1, arg11=34 --> FieldDark 35
 * arg10=3, arg11=4 --> IndoorDark 5
 
-| Arg 10 Value | Scene Type |
+| Arg 10 | Scene Type |
 | ------------ | ---------- |
 | 0 | FieldLight |
 | 1 | FieldDark |
