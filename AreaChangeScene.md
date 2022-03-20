@@ -6,7 +6,7 @@ This object changes the game scene when Link comes in contact with it. Multiple 
 
 ### Arg 0
 
-Somehow combines with arg2 (and possibly arg1) to specify destination within a scene
+Corresponds to the spawn point (`ID`: 7)
 
 ### Arg 1
 
@@ -14,7 +14,7 @@ Unknown, always 5 for some reason
 
 ### Arg 2
 
-Somehow combines with arg0 (and possibly arg1) to specify destination within a scene
+Somehow combines with arg0 to specify destination within a scene
 
 ### Arg 3
 
