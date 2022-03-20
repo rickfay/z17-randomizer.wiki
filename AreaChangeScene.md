@@ -19,7 +19,9 @@ Somehow combines with arg0 to specify destination within a scene
 
 ### Arg 3
 
-This is mostly set to 0, but the portal in Inside Hyrule Castle gives it a value of 10 to give it the long portal transition animation. For some reason the portal south of Eastern Ruins gives it a value of 1, but the reason is unclear.
+This is mostly set to 0, with two exceptions:
+* The Inside Hyrule Castle portal uses a value of 10, which causes that portal to use the longer animation for the first time you enter Lorule.
+* The portal south of Eastern Ruins uses a value of 1, but the reason is unclear.
 
 ### Args 4 + 5
 
