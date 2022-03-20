@@ -51,8 +51,27 @@ Examples:
 | 3 | IndoorDark |
 | 4 | CaveLight |
 | 5 | CaveDark |
-
-Needs more info
+| 6 |  |
+| 7 | CrossBattle |
+| 8 | Demo |
+| 9 | DungeonEast |
+| 10 | DungeonWind |
+| 11 | DungeonHera |
+| 12 | DungeonCastle |
+| 13 | DungeonDark |
+| 14 | DungeonWater |
+| 15 | DungeonDokuro |
+| 16 | DungeonHagure |
+| 17 | DungeonIce |
+| 18 | DungeonSand |
+| 19 | DungeonKame |
+| 20 | DungeonGanon |
+| 21 | DungeonBoss |
+| 22 | AttractionLight |
+| 23 | AttractionDark |
+| 24 | EnemyAttackS |
+| 25 | EnemyAttackM |
+| 26 | EnemyAttackL |
 
 ### Arg 12
 
