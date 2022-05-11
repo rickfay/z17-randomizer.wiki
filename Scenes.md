@@ -206,7 +206,7 @@ This is a reference guide for area locations as named by the game files.
 
 | Name | Dungeon | Floor |
 | --- | --- | --- |
-| DungeonBoss1 | Throne Room | 1F |
+| DungeonBoss1 | Throne Room | - |
 | DungeonCastle1 | Hyrule Castle | 2F |
 | DungeonCastle2 | Hyrule Castle | 3F |
 | DungeonCastle3 | Hyrule Castle | 4F |
