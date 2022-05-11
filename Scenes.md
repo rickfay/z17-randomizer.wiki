@@ -102,7 +102,9 @@ This is a reference guide for area locations as named by the game files.
 | FieldDark42 | ALttP Zora's River Assets ? |
 | FieldDark43 | ALttP Under Bridge Assets ? |
 
-# Hyrule Caves
+# Caves
+
+## Hyrule Caves
 
 | Name | Description |
 | --- | --- |
@@ -137,7 +139,7 @@ This is a reference guide for area locations as named by the game files.
 | CaveLight29 | Eastern Ruins Heart Piece Cave |
 | CaveLight30 | Eastern Ruins / Witch's Hut Connector Cave |
 
-# Lorule Caves
+## Lorule Caves
 
 | Name | Description |
 | --- | --- |
@@ -157,7 +159,9 @@ This is a reference guide for area locations as named by the game files.
 | CaveDark14 | Great Rupee Fairy Cave |
 | CaveDark15 | Thief Girl Cave |
 
-# Hyrule Indoor
+# Indoor
+
+## Hyrule Indoor
 
 | Name | Description |
 | --- | --- |
@@ -183,7 +187,7 @@ This is a reference guide for area locations as named by the game files.
 | IndoorLight20 | Fortune's Choice |
 | IndoorLight21 | Woman's House |
 
-# Lorule Indoor
+## Lorule Indoor
 
 | Name | Description |
 | --- | --- |
@@ -243,18 +247,57 @@ This is a reference guide for area locations as named by the game files.
 
 # Treasure Dungeons
 
+## Hyrule Treasure Dungeons
+
 | Name | Description |
 | --- | --- |
-| AttractionDark1 | Vacant House |
-| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
-| AttractionDark3 | Misery Mire |
 | AttractionLight1 | Eastern Ruins |
 | AttractionLight2 | Southern Ruins |
 | AttractionLight3 | Haunted Grove |
 | AttractionLight4 | Death Mountain |
 | AttractionLight5 | Sanctuary |
 
+## Lorule Treasure Dungeons
+
+| Name | Description |
+| --- | --- |
+| AttractionDark1 | Vacant House |
+| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
+| AttractionDark3 | Misery Mire |
+
 # Treacherous Tower
+
+## Beginner
+
+| Name | Description |
+| --- | --- |
+| EnemyAttackS1 |  |
+| EnemyAttackS2 |  |
+| EnemyAttackS3 |  |
+| EnemyAttackS4 |  |
+| EnemyAttackS5 |  |
+
+## Intermediate
+
+| Name | Description |
+| --- | --- |
+| EnemyAttackM1 |  |
+| EnemyAttackM2 |  |
+| EnemyAttackM3 |  |
+| EnemyAttackM4 |  |
+| EnemyAttackM5 |  |
+| EnemyAttackM6 |  |
+| EnemyAttackM7 |  |
+| EnemyAttackM8 |  |
+| EnemyAttackM9 |  |
+| EnemyAttackM10 |  |
+| EnemyAttackM11 |  |
+| EnemyAttackM12 |  |
+| EnemyAttackM13 |  |
+| EnemyAttackM14 |  |
+| EnemyAttackM15 |  |
+
+## Advanced
 
 | Name | Description |
 | --- | --- |
@@ -308,26 +351,8 @@ This is a reference guide for area locations as named by the game files.
 | EnemyAttackL48 |  |
 | EnemyAttackL49 |  |
 | EnemyAttackL50 |  |
-| EnemyAttackM1 |  |
-| EnemyAttackM2 |  |
-| EnemyAttackM3 |  |
-| EnemyAttackM4 |  |
-| EnemyAttackM5 |  |
-| EnemyAttackM6 |  |
-| EnemyAttackM7 |  |
-| EnemyAttackM8 |  |
-| EnemyAttackM9 |  |
-| EnemyAttackM10 |  |
-| EnemyAttackM11 |  |
-| EnemyAttackM12 |  |
-| EnemyAttackM13 |  |
-| EnemyAttackM14 |  |
-| EnemyAttackM15 |  |
-| EnemyAttackS1 |  |
-| EnemyAttackS2 |  |
-| EnemyAttackS3 |  |
-| EnemyAttackS4 |  |
-| EnemyAttackS5 |  |
+
+
 
 # Cutscenes
 
