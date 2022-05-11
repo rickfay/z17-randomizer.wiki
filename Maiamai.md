@@ -30,7 +30,7 @@ Type names are unofficial.
 
 # Hyrule Maiamai
 
-| Location | Scene | UNQ | Arg 0 | Arg 1 |
+| Location | Scene | UNQ | Arg0 | Arg1 |
 | --- | --- | --- | --- | --- |
 | Lost Woods | FieldLight1 | 47 | 1 | 3 |
 | Lost Woods | FieldLight1 | 239 | 2 | 6 |
@@ -87,7 +87,7 @@ Type names are unofficial.
 
 # Lorule Maiamai
 
-| Location | Scene | UNQ | Arg 0 | Arg 1 |
+| Location | Scene | UNQ | Arg0 | Arg1 |
 | --- | --- | --- | --- | --- |
 | Skull Woods | FieldDark1 | 317 | 1 | 6 |
 | Skull Woods | FieldDark1 | 318 | 2 | 3 |
