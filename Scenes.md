@@ -100,19 +100,6 @@ This is a reference guide for area locations as named by the game files.
 | FieldDark42 |  |
 | FieldDark43 |  |
 
-# Treasure Dungeons
-
-| Name | Description |
-| --- | --- |
-| AttractionDark1 | Vacant House |
-| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
-| AttractionDark3 | Misery Mire |
-| AttractionLight1 | Eastern Ruins |
-| AttractionLight2 | Southern Ruins |
-| AttractionLight3 | Haunted Grove |
-| AttractionLight4 | Death Mountain |
-| AttractionLight5 | Sanctuary |
-
 # Hyrule Caves
 
 | Name | Description |
@@ -168,58 +155,6 @@ This is a reference guide for area locations as named by the game files.
 | CaveDark14 | Great Rupee Fairy Cave |
 | CaveDark15 | Thief Girl Cave |
 
-# Cutscenes
-| Name | Description |
-| --- | --- |
-| Demo1 | Intro Cutscene |
-| Demo2 | Sanctuary Cutscene |
-| Demo3 | Eastern Palace Cutscene |
-| Demo4 |  |
-| Demo5 |  |
-| Demo6 |  |
-| Demo7 |  |
-| Demo8 |  |
-| Demo9 |  |
-| Demo10 |  |
-
-#Dungeons
-
-| Name | Description |
-| --- | --- |
-| DungeonBoss1 |  |
-| DungeonCastle1 |  |
-| DungeonCastle2 |  |
-| DungeonCastle3 |  |
-| DungeonCastle4 |  |
-| DungeonCastle5 |  |
-| DungeonCastle6 |  |
-| DungeonCastle7 |  |
-| DungeonDark1 | Dark Palace B1 |
-| DungeonDark2 |  |
-| DungeonDark3 |  |
-| DungeonDokuro1 |  |
-| DungeonDokuro2 |  |
-| DungeonEast1 |  |
-| DungeonEast2 |  |
-| DungeonEast3 |  |
-| DungeonGanon1 |  |
-| DungeonHagure1 | Thieves' Hideout |
-| DungeonHera1 |  |
-| DungeonIce1 |  |
-| DungeonKame1 |  |
-| DungeonKame2 |  |
-| DungeonKame3 |  |
-| DungeonSand1 |  |
-| DungeonSand2 |  |
-| DungeonSand3 |  |
-| DungeonWater1 |  |
-| DungeonWater2 |  |
-| DungeonWater3 |  |
-| DungeonWind1 |  |
-| DungeonWind2 |  |
-| DungeonWind3 |  |
-| DungeonWind4 |  |
-
 # Hyrule Indoor
 
 | Name | Description |
@@ -266,6 +201,57 @@ This is a reference guide for area locations as named by the game files.
 | IndoorDark14 |  |
 | IndoorDark15 |  |
 | IndoorDark16 |  |
+
+# Dungeons
+
+| Name | Description |
+| --- | --- |
+| DungeonBoss1 |  |
+| DungeonCastle1 |  |
+| DungeonCastle2 |  |
+| DungeonCastle3 |  |
+| DungeonCastle4 |  |
+| DungeonCastle5 |  |
+| DungeonCastle6 |  |
+| DungeonCastle7 |  |
+| DungeonDark1 | Dark Palace B1 |
+| DungeonDark2 |  |
+| DungeonDark3 |  |
+| DungeonDokuro1 |  |
+| DungeonDokuro2 |  |
+| DungeonEast1 |  |
+| DungeonEast2 |  |
+| DungeonEast3 |  |
+| DungeonGanon1 |  |
+| DungeonHagure1 | Thieves' Hideout |
+| DungeonHera1 |  |
+| DungeonIce1 |  |
+| DungeonKame1 |  |
+| DungeonKame2 |  |
+| DungeonKame3 |  |
+| DungeonSand1 |  |
+| DungeonSand2 |  |
+| DungeonSand3 |  |
+| DungeonWater1 |  |
+| DungeonWater2 |  |
+| DungeonWater3 |  |
+| DungeonWind1 |  |
+| DungeonWind2 |  |
+| DungeonWind3 |  |
+| DungeonWind4 |  |
+
+# Treasure Dungeons
+
+| Name | Description |
+| --- | --- |
+| AttractionDark1 | Vacant House |
+| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
+| AttractionDark3 | Misery Mire |
+| AttractionLight1 | Eastern Ruins |
+| AttractionLight2 | Southern Ruins |
+| AttractionLight3 | Haunted Grove |
+| AttractionLight4 | Death Mountain |
+| AttractionLight5 | Sanctuary |
 
 # Treacherous Tower
 
@@ -341,6 +327,21 @@ This is a reference guide for area locations as named by the game files.
 | EnemyAttackS3 |  |
 | EnemyAttackS4 |  |
 | EnemyAttackS5 |  |
+
+# Cutscenes
+
+| Name | Description |
+| --- | --- |
+| Demo1 | Intro Cutscene |
+| Demo2 | Sanctuary Cutscene |
+| Demo3 | Eastern Palace Cutscene |
+| Demo4 |  |
+| Demo5 |  |
+| Demo6 |  |
+| Demo7 |  |
+| Demo8 |  |
+| Demo9 |  |
+| Demo10 |  |
 
 # StreetPass
 
