@@ -139,19 +139,19 @@ This is a reference guide for area locations as named by the game files.
 
 | Name | Description |
 | --- | --- |
-| CaveDark1 |  |
-| CaveDark2 |  |
-| CaveDark3 |  |
-| CaveDark4 |  |
-| CaveDark5 |  |
-| CaveDark6 |  |
-| CaveDark7 |  |
-| CaveDark8 |  |
-| CaveDark9 |  |
+| CaveDark1 | Swamp Palace Foyer |
+| CaveDark2 | Haunted Grove Big Bomb Cave |
+| CaveDark3 | Swamp Big Bomb Cave |
+| CaveDark4 | "DefaultGround" ??? |
+| CaveDark5 | Graveyard Church Cave |
+| CaveDark6 | Hinox Cave |
+| CaveDark7 | West Death Mountain Big Fairy Cave |
+| CaveDark8 | Mysterious Man Cave |
+| CaveDark9 | Ice Cave |
 | CaveDark10 | Chamber of Sages |
-| CaveDark11 |  |
-| CaveDark12 |  |
-| CaveDark13 |  |
+| CaveDark11 | Lorule Coldfoot Fairy Cave |
+| CaveDark12 | Dark Maze Fairy Cave |
+| CaveDark13 | Dark Maze Big Fairy Cave |
 | CaveDark14 | Great Rupee Fairy Cave |
 | CaveDark15 | Thief Girl Cave |
 
