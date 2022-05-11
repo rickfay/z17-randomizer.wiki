@@ -4,6 +4,8 @@ There seem to be several unused generic caves with just a Treasure Chest and a l
 
 # Fields
 
+These maps show how _most_ of the FieldLight and FieldDark areas are layed out. See the tables below for a complete list.
+
 [![](https://i.imgur.com/LfD0yIx.jpg)](https://i.imgur.com/LfD0yIx.jpg)
 
 
