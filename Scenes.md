@@ -335,19 +335,19 @@ This is a reference guide for area locations as named by the game files.
 | Demo2 | Sanctuary Cutscene |
 | Demo3 | Eastern Palace Cutscene |
 | Demo4 | Yuga revives Ganon Cutscene |
-| Demo5 |  |
-| Demo6 |  |
-| Demo7 |  |
-| Demo8 |  |
-| Demo9 |  |
-| Demo10 |  |
+| Demo5 | Lorule Sacred Realm Story Cutscene |
+| Demo6 | Begin Final Boss Cutscene |
+| Demo7 | Yuganon Betrays Hilda (shock) |
+| Demo8 | Ravio confronts Hilda |
+| Demo9 | Lorule Sacred Realm Ending Cutscene |
+| Demo10 | Credits |
 
 # StreetPass
 
 | Name | Description |
 | --- | --- |
-| CrossBattle1 |  |
-| CrossBattle2 |  |
-| CrossBattle3 |  |
-| CrossBattle4 |  |
-| CrossBattle5 |  |
+| CrossBattle1 | Sky Arena |
+| CrossBattle2 | Forest Arena |
+| CrossBattle3 | Desert Arena |
+| CrossBattle4 | Ice Arena |
+| CrossBattle5 | Fire Arena |
