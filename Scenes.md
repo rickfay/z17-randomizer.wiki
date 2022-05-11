@@ -4,7 +4,9 @@ There seem to be several unused generic caves with just a Treasure Chest and a l
 
 # Fields
 
-![](https://i.imgur.com/LfD0yIx.jpg)
+[![](https://i.imgur.com/LfD0yIx.jpg)](https://i.imgur.com/LfD0yIx.jpg)
+
+
 
 ## Hyrule Field
 
