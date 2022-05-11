@@ -93,12 +93,12 @@ This is a reference guide for area locations as named by the game files.
 | FieldDark35 | Lake Lolia |
 | FieldDark36 | Lorule Coldfoot |
 | FieldDark37 | Misery Mire Entrance |
-| FieldDark38 |  |
+| FieldDark38 | Octoball Derby Minigame |
 | FieldDark39 | Rupee Rush Minigame |
 | FieldDark40 | South East Corner |
-| FieldDark41 |  |
-| FieldDark42 |  |
-| FieldDark43 |  |
+| FieldDark41 | ALttP Lost Woods Assets ? |
+| FieldDark42 | ALttP Zora's River Assets ? |
+| FieldDark43 | ALttP Under Bridge Assets ? |
 
 # Hyrule Caves
 
