@@ -1,8 +1,10 @@
 This is a reference guide for area locations as named by the game files.
 
+# Fields
+
 ![](https://i.imgur.com/LfD0yIx.jpg)
 
-# Hyrule Field
+## Hyrule Field
 
 | Name | Description |
 | --- | --- |
@@ -52,7 +54,7 @@ This is a reference guide for area locations as named by the game files.
 | FieldLight44 | Master Sword (Hero Mode Ending) |
 | FieldLight45 | Rupee Rush Minigame |
 
-# Lorule Field
+## Lorule Field
 
 | Name | Description |
 | --- | --- |
