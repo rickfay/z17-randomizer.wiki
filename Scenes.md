@@ -104,14 +104,14 @@ This is a reference guide for area locations as named by the game files.
 
 | Name | Description |
 | --- | --- |
-| AttractionDark1 | Vacant House Treasure Dungeon |
-| AttractionDark2 | Lorule Sanctuary |
-| AttractionDark3 | Misery Mire Treasure Dungeon |
-| AttractionLight1 | Eastern Ruins Treasure Dungeon |
-| AttractionLight2 | Southern Ruins Treasure Dungeon |
-| AttractionLight3 | Haunted Grove Treasure Dungeon |
-| AttractionLight4 | Death Mountain Treasure Dungeon |
-| AttractionLight5 | Sanctuary Treasure Dungeon |
+| AttractionDark1 | Vacant House |
+| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
+| AttractionDark3 | Misery Mire |
+| AttractionLight1 | Eastern Ruins |
+| AttractionLight2 | Southern Ruins |
+| AttractionLight3 | Haunted Grove |
+| AttractionLight4 | Death Mountain |
+| AttractionLight5 | Sanctuary |
 
 # Hyrule Caves
 
