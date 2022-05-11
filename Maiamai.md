@@ -12,7 +12,9 @@ It's unclear how this data is used.
 
 # Arg1 - Type
 
-Determines how the Maiamai is found and its behavior, according to the following table:
+Determines how the Maiamai is found and its behavior, according to the table below.
+
+Type names are unofficial.
 
 | Arg1 | Type | Notes |
 | --- | --- | --- |
