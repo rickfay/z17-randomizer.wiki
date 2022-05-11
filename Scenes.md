@@ -46,10 +46,10 @@ This is a reference guide for area locations as named by the game files.
 | FieldLight38 | Lost Woods Maze |
 | FieldLight39 | Under Bridge |
 | FieldLight40 | South East Corner |
-| FieldLight41 |  |
-| FieldLight42 |  |
+| FieldLight41 | Master Sword (Ending) |
+| FieldLight42 | Cucco Minigame |
 | FieldLight43 | Sacred Realm |
-| FieldLight44 |  |
+| FieldLight44 | Master Sword (Hero Mode Ending) |
 | FieldLight45 | Rupee Rush Minigame |
 
 # Lorule Field
