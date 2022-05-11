@@ -217,24 +217,24 @@ This is a reference guide for area locations as named by the game files.
 | DungeonDark1 | Dark Palace | B1 |
 | DungeonDark2 | Dark Palace | 1F |
 | DungeonDark3 | Dark Palace | 2F |
-| DungeonDokuro1 | Skull Woods | |
-| DungeonDokuro2 | Skull Woods | |
+| DungeonDokuro1 | Skull Woods | B1 |
+| DungeonDokuro2 | Skull Woods | B2 |
 | DungeonEast1 | Eastern Palace | 1F |
 | DungeonEast2 | Eastern Palace | 2F |
 | DungeonEast3 | Eastern Palace | 3F |
 | DungeonGanon1 | Lorule Castle | - |
-| DungeonHagure1 | Thieves' Hideout | |
+| DungeonHagure1 | Thieves' Hideout | - |
 | DungeonHera1 | Tower of Hera | - |
 | DungeonIce1 | Ice Ruins | - |
-| DungeonKame1 | Turtle Rock | |
-| DungeonKame2 | Turtle Rock | |
-| DungeonKame3 | Turtle Rock | |
+| DungeonKame1 | Turtle Rock | 1F |
+| DungeonKame2 | Turtle Rock | B1 |
+| DungeonKame3 | Turtle Rock | B2 |
 | DungeonSand1 | Desert Palace | 1F |
 | DungeonSand2 | Desert Palace | 2F |
 | DungeonSand3 | Desert Palace | 3F |
-| DungeonWater1 | Swamp Palace | |
-| DungeonWater2 | Swamp Palace | |
-| DungeonWater3 | Swamp Palace | |
+| DungeonWater1 | Swamp Palace | 1F |
+| DungeonWater2 | Swamp Palace | B1 |
+| DungeonWater3 | Swamp Palace | 2F |
 | DungeonWind1 | House of Gales | 1F |
 | DungeonWind2 | House of Gales | 2F |
 | DungeonWind3 | House of Gales | 3F |
