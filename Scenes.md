@@ -161,25 +161,25 @@ This is a reference guide for area locations as named by the game files.
 | --- | --- |
 | IndoorLight1 | Link's House |
 | IndoorLight2 | Witch's Hut |
-| IndoorLight3 |  |
-| IndoorLight4 |  |
-| IndoorLight5 |  |
-| IndoorLight6 |  |
+| IndoorLight3 | Kakariko Jail Cell |
+| IndoorLight4 | Leads to Rosso's House Interior ? |
+| IndoorLight5 | Some Treasure Cave leading to Link's House Exterior ? |
+| IndoorLight6 | Lakeside Item Shop |
 | IndoorLight7 | Zelda's Study |
-| IndoorLight8 |  |
-| IndoorLight9 |  |
+| IndoorLight8 | Kakariko Item Shop |
+| IndoorLight9 | Kakariko Cucco House |
 | IndoorLight10 | Rosso's House |
 | IndoorLight11 | Sanctuary Church |
 | IndoorLight12 | Hyrule Castle |
-| IndoorLight13 |  |
-| IndoorLight14 |  |
+| IndoorLight13 | Some Treasure Cave leading to Link's House Exterior ? |
+| IndoorLight14 | Stylish Woman's House |
 | IndoorLight15 | Milk Bar |
-| IndoorLight16 |  |
-| IndoorLight17 |  |
-| IndoorLight18 |  |
+| IndoorLight16 | Sahasrahla's House |
+| IndoorLight17 | Bee Guy's House |
+| IndoorLight18 | Fortune-Teller |
 | IndoorLight19 | Blacksmith's House |
-| IndoorLight20 |  |
-| IndoorLight21 |  |
+| IndoorLight20 | Fortune's Choice House |
+| IndoorLight21 | Woman's House |
 
 # Lorule Indoor
 
