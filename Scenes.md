@@ -8,44 +8,44 @@ This is a reference guide for area locations as named by the game files.
 | --- | --- |
 | FieldLight1 | Lost Woods |
 | FieldLight2 | Outside Rosso's House |
-| FieldLight3 |  |
-| FieldLight4 |  |
-| FieldLight5 |  |
-| FieldLight6 |  |
-| FieldLight7 |  |
-| FieldLight8 |  |
-| FieldLight9 |  |
-| FieldLight10 |  |
-| FieldLight11 |  |
-| FieldLight12 |  |
-| FieldLight13 |  |
+| FieldLight3 | West Death Mountain |
+| FieldLight4 | East Death Mountain |
+| FieldLight5 | Death Mountain Treasure Dungeon |
+| FieldLight6 | Moldorm Cave Entrance |
+| FieldLight7 | Zora's Domain Entrance |
+| FieldLight8 | Twin Paths to Lost Woods |
+| FieldLight9 | Fortune-Teller Area |
+| FieldLight10 | Small Pond |
+| FieldLight11 | Sanctuary Exterior |
+| FieldLight12 | Sanctuary Graveyard |
+| FieldLight13 | Sanctuary Treasure Dungeon |
 | FieldLight14 | Outside Witch's Hut |
-| FieldLight15 |  |
+| FieldLight15 | Zora's Domain South |
 | FieldLight16 | Kakariko Village |
-| FieldLight17 |  |
+| FieldLight17 | Behind Blacksmith |
 | FieldLight18 | Hyrule Castle |
-| FieldLight19 |  |
-| FieldLight20 |  |
-| FieldLight21 |  |
-| FieldLight22 |  |
-| FieldLight23 |  |
-| FieldLight24 |  |
-| FieldLight25 |  |
-| FieldLight26 |  |
+| FieldLight19 | Wooden Bridge |
+| FieldLight20 | Eastern Ruins |
+| FieldLight21 | Blacksmith |
+| FieldLight22 | Eastern Ruins Rocks |
+| FieldLight23 | Rupee Rush |
+| FieldLight24 | Cucco Ranch |
+| FieldLight25 | Haunted Grove |
+| FieldLight26 | West of Link's House |
 | FieldLight27 | Outside Link's House |
-| FieldLight28 |  |
-| FieldLight29 |  |
-| FieldLight30 |  |
-| FieldLight31 |  |
-| FieldLight32 |  |
-| FieldLight33 |  |
+| FieldLight28 | Bridge |
+| FieldLight29 | Eastern Ruins Entrance |
+| FieldLight30 | South of Eastern Ruins |
+| FieldLight31 | Desert |
+| FieldLight32 | Haunted Grove South |
+| FieldLight33 | Southern Ruins |
 | FieldLight34 | Master Sword |
 | FieldLight35 | Lake Hylia |
-| FieldLight36 |  |
-| FieldLight37 |  |
+| FieldLight36 | Hyrule Hotfoot |
+| FieldLight37 | Portal to Misery Mire |
 | FieldLight38 | Lost Woods Maze |
 | FieldLight39 | Under Bridge |
-| FieldLight40 |  |
+| FieldLight40 | South East Corner |
 | FieldLight41 |  |
 | FieldLight42 |  |
 | FieldLight43 | Sacred Realm |
@@ -57,45 +57,45 @@ This is a reference guide for area locations as named by the game files.
 | Name | Description |
 | --- | --- |
 | FieldDark1 | Skull Woods (overworld) |
-| FieldDark2 |  |
-| FieldDark3 |  |
-| FieldDark4 |  |
-| FieldDark5 |  |
-| FieldDark6 |  |
-| FieldDark7 |  |
-| FieldDark8 |  |
-| FieldDark9 |  |
-| FieldDark10 |  |
-| FieldDark11 |  |
-| FieldDark12 |  |
-| FieldDark13 |  |
-| FieldDark14 |  |
-| FieldDark15 |  |
-| FieldDark16 |  |
-| FieldDark17 |  |
-| FieldDark18 |  |
-| FieldDark19 |  |
+| FieldDark2 | Dark Cucco Shack |
+| FieldDark3 | West Death Mountain |
+| FieldDark4 | East Death Mountain |
+| FieldDark5 | Ice Ruins |
+| FieldDark6 | South of Dark Cucco Shack |
+| FieldDark7 | Ku's Domain |
+| FieldDark8 | Twin Paths to Skull Woods |
+| FieldDark9 | Skull Woods Entrance |
+| FieldDark10 | Dried Pond |
+| FieldDark11 | Graveyard Entrance |
+| FieldDark12 | Graveyard |
+| FieldDark13 | Ku River |
+| FieldDark14 | Ku's Domain Canyon |
+| FieldDark15 | Ku's Domain Entrance |
+| FieldDark16 | Thieves' Town |
+| FieldDark17 | Fortune-Teller |
+| FieldDark18 | Lorule Castle |
+| FieldDark19 | Graveyard Peninsula |
 | FieldDark20 | Dark Maze |
-| FieldDark21 |  |
-| FieldDark22 |  |
-| FieldDark23 |  |
-| FieldDark24 |  |
-| FieldDark25 |  |
-| FieldDark26 |  |
-| FieldDark27 |  |
-| FieldDark28 |  |
-| FieldDark29 |  |
-| FieldDark30 |  |
-| FieldDark31 |  |
-| FieldDark32 |  |
-| FieldDark33 |  |
+| FieldDark21 | Blacksmith |
+| FieldDark22 | Dark Ruins Rocks |
+| FieldDark23 | Rupee Rush |
+| FieldDark24 | Big Bomb Flower Shop |
+| FieldDark25 | Octoball Derby |
+| FieldDark26 | Pegasus Boots Dungeon |
+| FieldDark27 | Vacant House |
+| FieldDark28 | Dark Ruins / Lake Canyon |
+| FieldDark29 | Dark Maze Entrance |
+| FieldDark30 | South of Dark Maze |
+| FieldDark31 | Misery Mire |
+| FieldDark32 | Haunted Grove |
+| FieldDark33 | Southern Ruins |
 | FieldDark34 | Under Bridge (Unused) |
-| FieldDark35 |  |
-| FieldDark36 |  |
-| FieldDark37 |  |
+| FieldDark35 | Lake Lolia |
+| FieldDark36 | Lorule Coldfoot |
+| FieldDark37 | Misery Mire Entrance |
 | FieldDark38 |  |
-| FieldDark39 | Lorule Rupee Rush |
-| FieldDark40 |  |
+| FieldDark39 | Rupee Rush Minigame |
+| FieldDark40 | South East Corner |
 | FieldDark41 |  |
 | FieldDark42 |  |
 | FieldDark43 |  |
