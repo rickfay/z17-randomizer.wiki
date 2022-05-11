@@ -89,7 +89,7 @@ This is a reference guide for area locations as named by the game files.
 | FieldDark31 | Misery Mire |
 | FieldDark32 | Haunted Grove |
 | FieldDark33 | Southern Ruins |
-| FieldDark34 | Under Bridge (Unused) |
+| FieldDark34 | ALttP Under Bridge Assets ? |
 | FieldDark35 | Lake Lolia |
 | FieldDark36 | Lorule Coldfoot |
 | FieldDark37 | Misery Mire Entrance |
@@ -104,36 +104,36 @@ This is a reference guide for area locations as named by the game files.
 
 | Name | Description |
 | --- | --- |
-| CaveLight1 | Donkey Cave |
-| CaveLight2 |  |
-| CaveLight3 |  |
-| CaveLight4 |  |
-| CaveLight5 |  |
-| CaveLight6 |  |
+| CaveLight1 | Donkey Cave (1st DM Cave) |
+| CaveLight2 | Amida Cave (2nd/3rd DM Cave) |
+| CaveLight3 | Every side cave on East Death Mountain |
+| CaveLight4 | Kakariko Well |
+| CaveLight5 | Sanctuary Portal Cave |
+| CaveLight6 | Rosso Cave |
 | CaveLight7 | Zora's Domain |
-| CaveLight8 |  |
-| CaveLight9 |  |
-| CaveLight10 |  |
-| CaveLight11 |  |
-| CaveLight12 |  |
-| CaveLight13 |  |
-| CaveLight14 |  |
+| CaveLight8 | Desert Fairy Cave |
+| CaveLight9 | ALttP's Ice Rod Cave |
+| CaveLight10 | Fairy Cave by Eastern Ruins Pegs |
+| CaveLight11 | Lake Hylia Dark Cave |
+| CaveLight12 | Big Fairy Cave at Eastern Ruins Entrance |
+| CaveLight13 | Waterfall Cave |
+| CaveLight14 | Some cave with 10 MassRupees that leads to Link's House Exterior? |
 | CaveLight15 | Mother Maiamai Cave ??? |
-| CaveLight16 |  |
-| CaveLight17 |  |
-| CaveLight18 |  |
-| CaveLight19 |  |
-| CaveLight20 |  |
-| CaveLight21 |  |
-| CaveLight22 |  |
-| CaveLight23 |  |
-| CaveLight24 |  |
-| CaveLight25 |  |
-| CaveLight26 |  |
-| CaveLight27 |  |
-| CaveLight28 | Southern Ruins Cave |
-| CaveLight29 |  |
-| CaveLight30 |  |
+| CaveLight16 | Blacksmith Cave |
+| CaveLight17 | Lost Woods Rumor Guy Cave |
+| CaveLight18 | Sanctuary Dungeon |
+| CaveLight19 | Moldorm Cave |
+| CaveLight20 | Portal to Misery Mire Area Big Fairy Cave |
+| CaveLight21 | Fortune-Teller Fairy Cave |
+| CaveLight22 | Some treasure cave that leads to Link's House Exterior? |
+| CaveLight23 | Some treasure cave that leads to Link's House Exterior? |
+| CaveLight24 | East Death Mountain Big Fairy Cave |
+| CaveLight25 | Fire Cave |
+| CaveLight26 | Southern Ruins Fairy Cave |
+| CaveLight27 | Runaway Item-Seller Cave |
+| CaveLight28 | Southern Ruins Connector Cave |
+| CaveLight29 | Eastern Ruins Heart Piece Cave |
+| CaveLight30 | Eastern Ruins / Witch's Hut Connector Cave |
 
 # Lorule Caves
 
@@ -169,7 +169,7 @@ This is a reference guide for area locations as named by the game files.
 | IndoorLight8 |  |
 | IndoorLight9 |  |
 | IndoorLight10 | Rosso's House |
-| IndoorLight11 |  |
+| IndoorLight11 | Sanctuary Church |
 | IndoorLight12 | Hyrule Castle |
 | IndoorLight13 |  |
 | IndoorLight14 |  |
