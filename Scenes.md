@@ -178,29 +178,29 @@ This is a reference guide for area locations as named by the game files.
 | IndoorLight17 | Bee Guy's House |
 | IndoorLight18 | Fortune-Teller |
 | IndoorLight19 | Blacksmith's House |
-| IndoorLight20 | Fortune's Choice House |
+| IndoorLight20 | Fortune's Choice |
 | IndoorLight21 | Woman's House |
 
 # Lorule Indoor
 
 | Name | Description |
 | --- | --- |
-| IndoorDark1 |  |
-| IndoorDark2 |  |
-| IndoorDark3 |  |
-| IndoorDark4 |  |
-| IndoorDark5 |  |
-| IndoorDark6 |  |
-| IndoorDark7 |  |
-| IndoorDark8 |  |
-| IndoorDark9 |  |
-| IndoorDark10 |  |
-| IndoorDark11 |  |
-| IndoorDark12 |  |
-| IndoorDark13 |  |
-| IndoorDark14 |  |
-| IndoorDark15 |  |
-| IndoorDark16 |  |
+| IndoorDark1 | Milk Bar |
+| IndoorDark2 | Something leading to Link's House Exterior ? |
+| IndoorDark3 | Big Bomb Flower Shop |
+| IndoorDark4 | Blacksmith |
+| IndoorDark5 | Hilda's Study |
+| IndoorDark6 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark7 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark8 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark9 | Lakeside Item Shop |
+| IndoorDark10 | Fortune-Teller |
+| IndoorDark11 | Vacant House |
+| IndoorDark12 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark13 | Thieves' Town Item Shop |
+| IndoorDark14 | Fortune's Choice |
+| IndoorDark15 | Thief Girl's House |
+| IndoorDark16 | Veteran Thief's House |
 
 # Dungeons
 
@@ -334,7 +334,7 @@ This is a reference guide for area locations as named by the game files.
 | Demo1 | Intro Cutscene |
 | Demo2 | Sanctuary Cutscene |
 | Demo3 | Eastern Palace Cutscene |
-| Demo4 |  |
+| Demo4 | Yuga revives Ganon Cutscene |
 | Demo5 |  |
 | Demo6 |  |
 | Demo7 |  |
