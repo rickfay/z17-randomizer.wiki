@@ -1,5 +1,7 @@
 This is a reference guide for area locations as named by the game files.
 
+There seem to be several unused generic caves with just a Treasure Chest and a loading zone to Link's House's exterior. These are denoted by *
+
 # Fields
 
 ![](https://i.imgur.com/LfD0yIx.jpg)
@@ -122,15 +124,15 @@ This is a reference guide for area locations as named by the game files.
 | CaveLight12 | Big Fairy Cave at Eastern Ruins Entrance |
 | CaveLight13 | Waterfall Cave |
 | CaveLight14 | Some cave with 10 MassRupees that leads to Link's House Exterior? |
-| CaveLight15 | Mother Maiamai Cave ??? |
+| CaveLight15 | Mother Maiamai Cave |
 | CaveLight16 | Blacksmith Cave |
 | CaveLight17 | Lost Woods Rumor Guy Cave |
 | CaveLight18 | Sanctuary Dungeon |
 | CaveLight19 | Moldorm Cave |
 | CaveLight20 | Portal to Misery Mire Area Big Fairy Cave |
 | CaveLight21 | Fortune-Teller Fairy Cave |
-| CaveLight22 | Some treasure cave that leads to Link's House Exterior? |
-| CaveLight23 | Some treasure cave that leads to Link's House Exterior? |
+| CaveLight22 | * |
+| CaveLight23 | * |
 | CaveLight24 | East Death Mountain Big Fairy Cave |
 | CaveLight25 | Fire Cave |
 | CaveLight26 | Southern Ruins Fairy Cave |
@@ -169,7 +171,7 @@ This is a reference guide for area locations as named by the game files.
 | IndoorLight2 | Witch's Hut |
 | IndoorLight3 | Kakariko Jail Cell |
 | IndoorLight4 | Leads to Rosso's House Interior ? |
-| IndoorLight5 | Some Treasure Cave leading to Link's House Exterior ? |
+| IndoorLight5 | * |
 | IndoorLight6 | Lakeside Item Shop |
 | IndoorLight7 | Zelda's Study |
 | IndoorLight8 | Kakariko Item Shop |
@@ -177,7 +179,7 @@ This is a reference guide for area locations as named by the game files.
 | IndoorLight10 | Rosso's House |
 | IndoorLight11 | Sanctuary Church |
 | IndoorLight12 | Hyrule Castle |
-| IndoorLight13 | Some Treasure Cave leading to Link's House Exterior ? |
+| IndoorLight13 | * |
 | IndoorLight14 | Stylish Woman's House |
 | IndoorLight15 | Milk Bar |
 | IndoorLight16 | Sahasrahla's House |
@@ -192,17 +194,17 @@ This is a reference guide for area locations as named by the game files.
 | Name | Description |
 | --- | --- |
 | IndoorDark1 | Milk Bar |
-| IndoorDark2 | Something leading to Link's House Exterior ? |
+| IndoorDark2 | * |
 | IndoorDark3 | Big Bomb Flower Shop |
 | IndoorDark4 | Blacksmith |
 | IndoorDark5 | Hilda's Study |
-| IndoorDark6 | Some treasure cave leading to Link's House Exterior ? |
-| IndoorDark7 | Some treasure cave leading to Link's House Exterior ? |
-| IndoorDark8 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark6 | * |
+| IndoorDark7 | * |
+| IndoorDark8 | * |
 | IndoorDark9 | Lakeside Item Shop |
 | IndoorDark10 | Fortune-Teller |
 | IndoorDark11 | Vacant House |
-| IndoorDark12 | Some treasure cave leading to Link's House Exterior ? |
+| IndoorDark12 | * |
 | IndoorDark13 | Thieves' Town Item Shop |
 | IndoorDark14 | Fortune's Choice |
 | IndoorDark15 | Thief Girl's House |
