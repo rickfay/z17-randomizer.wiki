@@ -204,41 +204,40 @@ This is a reference guide for area locations as named by the game files.
 
 # Dungeons
 
-| Name | Description |
-| --- | --- |
-| DungeonBoss1 |  |
-| DungeonCastle1 |  |
-| DungeonCastle2 |  |
-| DungeonCastle3 |  |
-| DungeonCastle4 |  |
-| DungeonCastle5 |  |
-| DungeonCastle6 |  |
-| DungeonCastle7 |  |
-| DungeonDark1 | Dark Palace B1 |
-| DungeonDark2 |  |
-| DungeonDark3 |  |
-| DungeonDokuro1 |  |
-| DungeonDokuro2 |  |
-| DungeonEast1 |  |
-| DungeonEast2 |  |
-| DungeonEast3 |  |
-| DungeonGanon1 |  |
-| DungeonHagure1 | Thieves' Hideout |
-| DungeonHera1 |  |
-| DungeonIce1 |  |
-| DungeonKame1 |  |
-| DungeonKame2 |  |
-| DungeonKame3 |  |
-| DungeonSand1 |  |
-| DungeonSand2 |  |
-| DungeonSand3 |  |
-| DungeonWater1 |  |
-| DungeonWater2 |  |
-| DungeonWater3 |  |
-| DungeonWind1 |  |
-| DungeonWind2 |  |
-| DungeonWind3 |  |
-| DungeonWind4 |  |
+| Name | Dungeon | Floor |
+| --- | --- | --- |
+| DungeonBoss1 | Throne Room | 1F |
+| DungeonCastle1 | Hyrule Castle | 2F |
+| DungeonCastle2 | Hyrule Castle | 3F |
+| DungeonCastle3 | Hyrule Castle | 4F |
+| DungeonCastle4 | Hyrule Castle | 5F |
+| DungeonCastle5 | Hyrule Castle | 6F |
+| DungeonCastle6 | Hyrule Castle | 7F |
+| DungeonCastle7 | Hyrule Castle | 8F |
+| DungeonDark1 | Dark Palace | B1 |
+| DungeonDark2 | Dark Palace | 1F |
+| DungeonDark3 | Dark Palace | 2F |
+| DungeonDokuro1 | Skull Woods | |
+| DungeonDokuro2 | Skull Woods | |
+| DungeonEast1 | Eastern Palace | 1F |
+| DungeonEast2 | Eastern Palace | 2F |
+| DungeonEast3 | Eastern Palace | 3F |
+| DungeonGanon1 | Lorule Castle | - |
+| DungeonHagure1 | Thieves' Hideout | |
+| DungeonHera1 | Tower of Hera | - |
+| DungeonIce1 | Ice Ruins | - |
+| DungeonKame1 | Turtle Rock | |
+| DungeonKame2 | Turtle Rock | |
+| DungeonKame3 | Turtle Rock | |
+| DungeonSand1 | Desert Palace | 1F |
+| DungeonSand2 | Desert Palace | 2F |
+| DungeonSand3 | Desert Palace | 3F |
+| DungeonWater1 | Swamp Palace | |
+| DungeonWater2 | Swamp Palace | |
+| DungeonWater3 | Swamp Palace | |
+| DungeonWind1 | House of Gales | 1F |
+| DungeonWind2 | House of Gales | 2F |
+| DungeonWind3 | House of Gales | 3F |
 
 # Treasure Dungeons
 
