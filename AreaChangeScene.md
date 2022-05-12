@@ -11,7 +11,7 @@ Corresponds to the spawn point (`ID`: 7)
 
 ### Arg 1
 
-Unknown, always 5 for some reason
+Unclear, always 5 for Portals.
 
 ### Arg 2
 
@@ -86,7 +86,7 @@ Unknown, always 0.0 (float value)
 
 # Portals
 
-### How this information is organized
+#### How this information is organized
 
 The arguments provided with each location are those that will bring the player _to_ the Destination Scene at the portal with the Destination UNQ. If you look in the game files you may be confused as portal AreaChangeScene objects do not contain their own coordinates, but those of their destination. I've chosen to organize them this way for usability purposes.
 
@@ -156,10 +156,15 @@ The arguments provided with each location are those that will bring the player _
 | Misery Mire ?? Portal | 15 | 5 | 1 | 0 | 4 | 4 | 815 | 845 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 58 |
 | Inside Lorule Castle | 1 | 5 | 9 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 0 | 0.0 | IndoorDark 5 | 14 |
 
-# Screen Transitions
-
-To be added
-
 # Entrances & Exits
 
-To be added
+### IndoorLight1
+| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Ravio's Shop | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | IndoorLight1 | 24 |
+
+### FieldLight27
+
+| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Link's House Door | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 26 | 0 | FieldLight27 | 51 |
