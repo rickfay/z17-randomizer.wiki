@@ -2,6 +2,7 @@
 
 | Flag | Effect(s) when Enabled |
 | --- | --- |
+| 0 |  |
 | 1 |  |
 | 2 |  |
 | 3 |  |
