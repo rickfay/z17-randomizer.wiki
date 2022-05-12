@@ -240,15 +240,17 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 
 ## Hyrule Castle
 
+Note: This dungeon is very out of order.
+
 | Name | Floor |
 | --- | --- |
 | DungeonCastle1 | 2F |
 | DungeonCastle2 | 3F |
-| DungeonCastle3 | 6F |
+| DungeonCastle7 | 4F |
 | DungeonCastle4 | 5F |
+| DungeonCastle3 | 6F |
 | DungeonCastle5 | 7F |
 | DungeonCastle6 | 8F |
-| DungeonCastle7 | 4F |
 
 ## Dark Palace
 
