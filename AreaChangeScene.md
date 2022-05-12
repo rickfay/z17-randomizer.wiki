@@ -84,13 +84,15 @@ Unknown, always 0
 
 Unknown, always 0.0 (float value)
 
-# Portals
+# Loading Zone Data
 
 #### How this information is organized
 
 The arguments provided with each location are those that will bring the player _to_ the Destination Scene at the portal with the Destination UNQ. If you look in the game files you may be confused as portal AreaChangeScene objects do not contain their own coordinates, but those of their destination. I've chosen to organize them this way for usability purposes.
 
-## Hyrule
+## Portals
+
+### Hyrule
 
 | Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -123,7 +125,7 @@ The arguments provided with each location are those that will bring the player _
 | Desert ??? Portal | 15 | 5 | 2 | 0 | 4 | 4 | 845 | 815 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 45 |
 | Inside Hyrule Castle | 3 | 5 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 6 | 0 | 0.0 | IndoorLight 7 | 10 |
 
-## Lorule
+### Lorule
 
 | Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,7 +158,7 @@ The arguments provided with each location are those that will bring the player _
 | Misery Mire ?? Portal | 15 | 5 | 1 | 0 | 4 | 4 | 815 | 845 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 58 |
 | Inside Lorule Castle | 1 | 5 | 9 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 0 | 0.0 | IndoorDark 5 | 14 |
 
-# Entrances & Exits
+## Entrances & Exits
 
 ### IndoorLight1
 | Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
