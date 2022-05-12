@@ -1002,4 +1002,5 @@
 | 997 |  |
 | 998 |  |
 | 999 |  |
-| 1000 |  |
+
+The highest value flag is not yet known, it may number into the 1000s.
