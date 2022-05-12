@@ -238,7 +238,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | --- | --- |
 | DungeonHera1 | 1F - 13F |
 
-## Hyrule Castle
+## Inside Hyrule Castle
 
 Note: This dungeon is very out of order.
 
