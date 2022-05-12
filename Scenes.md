@@ -277,88 +277,86 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 
 | Name | Description |
 | --- | --- |
-| EnemyAttackS1 | Beginner 1F |
-| EnemyAttackS2 | Beginner 2F |
-| EnemyAttackS3 | Beginner 3F |
-| EnemyAttackS4 | Beginner 4F |
-| EnemyAttackS5 | Beginner 5F |
+| EnemyAttackS1 | 1F |
+| EnemyAttackS2 | 2F |
+| EnemyAttackS3 | 3F |
+| EnemyAttackS4 | 4F |
+| EnemyAttackS5 | 5F |
 
 ## Intermediate
 
 | Name | Description |
 | --- | --- |
-| EnemyAttackM1 | Intermediate 1F |
-| EnemyAttackM2 | Intermediate 2F |
-| EnemyAttackM3 | Intermediate 3F |
-| EnemyAttackM4 | Intermediate 4F |
-| EnemyAttackM5 | Intermediate 5F |
-| EnemyAttackM6 | Intermediate 6F |
-| EnemyAttackM7 | Intermediate 7F |
-| EnemyAttackM8 | Intermediate 8F |
-| EnemyAttackM9 | Intermediate 9F |
-| EnemyAttackM10 | Intermediate 10F |
-| EnemyAttackM11 | Intermediate 11F |
-| EnemyAttackM12 | Intermediate 12F |
-| EnemyAttackM13 | Intermediate 13F |
-| EnemyAttackM14 | Intermediate 14F |
-| EnemyAttackM15 | Intermediate 15F |
+| EnemyAttackM1 | 1F |
+| EnemyAttackM2 | 2F |
+| EnemyAttackM3 | 3F |
+| EnemyAttackM4 | 4F |
+| EnemyAttackM5 | 5F |
+| EnemyAttackM6 | 6F |
+| EnemyAttackM7 | 7F |
+| EnemyAttackM8 | 8F |
+| EnemyAttackM9 | 9F |
+| EnemyAttackM10 | 10F |
+| EnemyAttackM11 | 11F |
+| EnemyAttackM12 | 12F |
+| EnemyAttackM13 | 13F |
+| EnemyAttackM14 | 14F |
+| EnemyAttackM15 | 15F |
 
 ## Advanced
 
 | Name | Description |
 | --- | --- |
-| EnemyAttackL1  | Advanced 1F |
-| EnemyAttackL2  | Advanced 2F |
-| EnemyAttackL3  | Advanced 3F |
-| EnemyAttackL4  | Advanced 4F |
-| EnemyAttackL5  | Advanced 5F |
-| EnemyAttackL6  | Advanced 6F |
-| EnemyAttackL7  | Advanced 7F |
-| EnemyAttackL8  | Advanced 8F |
-| EnemyAttackL9  | Advanced 9F |
-| EnemyAttackL10 | Advanced 10F |
-| EnemyAttackL11 | Advanced 11F |
-| EnemyAttackL12 | Advanced 12F |
-| EnemyAttackL13 | Advanced 13F |
-| EnemyAttackL14 | Advanced 14F |
-| EnemyAttackL15 | Advanced 15F |
-| EnemyAttackL16 | Advanced 16F |
-| EnemyAttackL17 | Advanced 17F |
-| EnemyAttackL18 | Advanced 18F |
-| EnemyAttackL19 | Advanced 19F |
-| EnemyAttackL20 | Advanced 20F |
-| EnemyAttackL21 | Advanced 21F |
-| EnemyAttackL22 | Advanced 22F |
-| EnemyAttackL23 | Advanced 23F |
-| EnemyAttackL24 | Advanced 24F |
-| EnemyAttackL25 | Advanced 25F |
-| EnemyAttackL26 | Advanced 26F |
-| EnemyAttackL27 | Advanced 27F |
-| EnemyAttackL28 | Advanced 28F |
-| EnemyAttackL29 | Advanced 29F |
-| EnemyAttackL30 | Advanced 30F |
-| EnemyAttackL31 | Advanced 31F |
-| EnemyAttackL32 | Advanced 32F |
-| EnemyAttackL33 | Advanced 33F |
-| EnemyAttackL34 | Advanced 34F |
-| EnemyAttackL35 | Advanced 35F |
-| EnemyAttackL36 | Advanced 36F |
-| EnemyAttackL37 | Advanced 37F |
-| EnemyAttackL38 | Advanced 38F |
-| EnemyAttackL39 | Advanced 39F |
-| EnemyAttackL40 | Advanced 40F |
-| EnemyAttackL41 | Advanced 41F |
-| EnemyAttackL42 | Advanced 42F |
-| EnemyAttackL43 | Advanced 43F |
-| EnemyAttackL44 | Advanced 44F |
-| EnemyAttackL45 | Advanced 45F |
-| EnemyAttackL46 | Advanced 46F |
-| EnemyAttackL47 | Advanced 47F |
-| EnemyAttackL48 | Advanced 48F |
-| EnemyAttackL49 | Advanced 49F |
-| EnemyAttackL50 | Advanced 50F |
-
-
+| EnemyAttackL1  |  1F |
+| EnemyAttackL2  |  2F |
+| EnemyAttackL3  |  3F |
+| EnemyAttackL4  |  4F |
+| EnemyAttackL5  |  5F |
+| EnemyAttackL6  |  6F |
+| EnemyAttackL7  |  7F |
+| EnemyAttackL8  |  8F |
+| EnemyAttackL9  |  9F |
+| EnemyAttackL10 |  10F |
+| EnemyAttackL11 |  11F |
+| EnemyAttackL12 |  12F |
+| EnemyAttackL13 |  13F |
+| EnemyAttackL14 |  14F |
+| EnemyAttackL15 |  15F |
+| EnemyAttackL16 |  16F |
+| EnemyAttackL17 |  17F |
+| EnemyAttackL18 |  18F |
+| EnemyAttackL19 |  19F |
+| EnemyAttackL20 |  20F |
+| EnemyAttackL21 |  21F |
+| EnemyAttackL22 |  22F |
+| EnemyAttackL23 |  23F |
+| EnemyAttackL24 |  24F |
+| EnemyAttackL25 |  25F |
+| EnemyAttackL26 |  26F |
+| EnemyAttackL27 |  27F |
+| EnemyAttackL28 |  28F |
+| EnemyAttackL29 |  29F |
+| EnemyAttackL30 |  30F |
+| EnemyAttackL31 |  31F |
+| EnemyAttackL32 |  32F |
+| EnemyAttackL33 |  33F |
+| EnemyAttackL34 |  34F |
+| EnemyAttackL35 |  35F |
+| EnemyAttackL36 |  36F |
+| EnemyAttackL37 |  37F |
+| EnemyAttackL38 |  38F |
+| EnemyAttackL39 |  39F |
+| EnemyAttackL40 |  40F |
+| EnemyAttackL41 |  41F |
+| EnemyAttackL42 |  42F |
+| EnemyAttackL43 |  43F |
+| EnemyAttackL44 |  44F |
+| EnemyAttackL45 |  45F |
+| EnemyAttackL46 |  46F |
+| EnemyAttackL47 |  47F |
+| EnemyAttackL48 |  48F |
+| EnemyAttackL49 |  49F |
+| EnemyAttackL50 |  50F |
 
 # Cutscenes
 
