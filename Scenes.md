@@ -221,11 +221,11 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | DungeonBoss1 | Throne Room | - |
 | DungeonCastle1 | Hyrule Castle | 2F |
 | DungeonCastle2 | Hyrule Castle | 3F |
-| DungeonCastle3 | Hyrule Castle | 4F |
+| DungeonCastle3 | Hyrule Castle | 6F |
 | DungeonCastle4 | Hyrule Castle | 5F |
-| DungeonCastle5 | Hyrule Castle | 6F |
-| DungeonCastle6 | Hyrule Castle | 7F |
-| DungeonCastle7 | Hyrule Castle | 8F |
+| DungeonCastle5 | Hyrule Castle | 7F |
+| DungeonCastle6 | Hyrule Castle | 8F |
+| DungeonCastle7 | Hyrule Castle | 4F |
 | DungeonDark1 | Dark Palace | B1 |
 | DungeonDark2 | Dark Palace | 1F |
 | DungeonDark3 | Dark Palace | 2F |
