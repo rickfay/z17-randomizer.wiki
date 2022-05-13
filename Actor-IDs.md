@@ -88,7 +88,7 @@
 | 86 | 0x56 | MassRockL ||
 | 87 | 0x57 | EnemySoldierRedSpear ||
 | 88 | 0x58 | NpcMobwoman ||
-| 89 | 0x59 | MassPotLight ||
+| 89 | 0x59 | MassPotLight | Pots |
 | 90 | 0x5A | ObjGtEvBottleEmpty ||
 | 91 | 0x5B | ObjPotShop ||
 | 92 | 0x5C | MojFanS ||
