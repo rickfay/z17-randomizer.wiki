@@ -27,7 +27,7 @@ Corresponds to the spawn point (`ID`: 7)
 
 ### Arg 2
 
-Somehow combines with arg0 to specify destination within a scene
+Unclear.
 
 ### Arg 3
 
