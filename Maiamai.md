@@ -4,7 +4,7 @@
 
 There are 100 Maiamai in the game, split evenly with 50 in Hyrule and 50 in Lorule.
 
-[Global Flag](https://github.com/rickfay/z17-randomizer/wiki/Flags#global-flags) 950 must be active for Maiamai to appear.
+[Global Flag](https://github.com/rickfay/z17-randomizer/wiki/Global-Flags) 950 must be active for Maiamai to appear.
 
 # Arg0 - Index
 
