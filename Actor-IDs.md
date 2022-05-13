@@ -167,7 +167,7 @@
 | 162 | 0xA2 | EnemyOctorok ||
 | 163 | 0xA3 | NpcZoraAttendant ||
 | 164 | 0xA4 | NpcShopManItem ||
-| 165 | 0xA5 | MojTelephone ||
+| 165 | 0xA5 | MojTelephone | Weather Vane (Hyrule) |
 | 166 | 0xA6 | MassRupee ||
 | 167 | 0xA7 | EnemySoldierGreat ||
 | 168 | 0xA8 | EnemyShooterGreat ||
@@ -466,7 +466,7 @@
 | 461 | 0x1CD | EnemyIceHinox ||
 | 462 | 0x1CE | NpcShopManFortuneUra ||
 | 463 | 0x1CF | NpcBridgeManUra ||
-| 464 | 0x1D0 | MojTelephoneDark ||
+| 464 | 0x1D0 | MojTelephoneDark | Weather Vane (Lorule) |
 | 465 | 0x1D1 | AreaCameraOffset ||
 | 466 | 0x1D2 | EnemyKuChase ||
 | 467 | 0x1D3 | MassYukaByunGanon ||
