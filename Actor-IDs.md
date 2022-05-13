@@ -115,7 +115,7 @@
 | 111 | 0x6F | MassTreeD ||
 | 112 | 0x70 | MojSwitchCandle ||
 | 112 | 0x70 | MapFloatRoom ||
-| 113 | 0x71 | MojDoorSwitch ||
+| 113 | 0x71 | MojDoorSwitch | Door opens in reaction to switch |
 | 114 | 0x72 | MassTreeSmall ||
 | 115 | 0x73 | MojWindS ||
 | 116 | 0x74 | MojWindL ||
@@ -184,7 +184,7 @@
 | 179 | 0xB3 | MojRentalHouse ||
 | 180 | 0xB4 | ObjHeartShop ||
 | 181 | 0xB5 | ObjStoneBeauty ||
-| 182 | 0xB6 | MojSwitchPull ||
+| 182 | 0xB6 | MojSwitchPull | Pullable Switch |
 | 183 | 0xB7 | MojStatueHint ||
 | 184 | 0xB8 | MassBlockColorWidthBlue ||
 | 185 | 0xB9 | MassBlockColorWidthRed ||
