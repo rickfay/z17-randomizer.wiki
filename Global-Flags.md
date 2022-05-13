@@ -1,5 +1,3 @@
-# Global Flags
-
 | Flag | Effect(s) when Enabled |
 | --- | --- |
 | 0 |  |
