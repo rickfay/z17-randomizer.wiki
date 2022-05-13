@@ -9,9 +9,21 @@ This object changes the game scene when Link comes in contact with it. Multiple 
 
 Corresponds to the spawn point (`ID`: 7)
 
-### Arg 1
+### Arg 1 - Loading Zone Type
 
-Unclear, always 5 for Portals.
+| Value | Type | Notes |
+| --- | --- | --- |
+| 0 | Normal | This is the usual type of loading zone, such as entering houses or caves, etc. |
+| 1 | Hole | |
+| 2 | Up Stairs | Stairs going up, plays a sound and the camera pans to show Link going up |
+| 3 | Down Stairs | Stairs going down, plays a sound and the camera pans to show Link going down |
+| 4 | Ceiling | Mostly found in House of Gales, accessed via Wind blowing Link upward into them |
+| 5 | Portal | Link must be Merged into a wall to activate these |
+| 6 | Dungeon Exit | |
+| 7 | Treacherous Tower | Loading Zones leading to the next floor |
+| 8 | Fake Up Stairs | Plays a stair climbing sound but Link does not actually climb any stairs |
+| 9 | Fake Down Stairs | Plays a stair climbing sound but Link does not actually descend any stairs |
+
 
 ### Arg 2
 
@@ -31,11 +43,7 @@ Unknown, appears set to 4 for all portals that aren't inside Hyrule Castle or Lo
 
 These two arguments are for the flags controlling the portal icons on the bottom screen. The convention used seems to be to place the entrance portal flag in argument 6 and the destination portal flag in argument 7, and then both are activated once the screen transition is activated.
 
-### Args 8 + 9
-
-Unknown, always 0
-
-### Args 10 + 11 
+### Args 10 + 11 - Destination Scene
 
 These two arguments combine to specify the destination scene. Argument 10 controls the type of scene, and Argument 11 is the scene index.
 
