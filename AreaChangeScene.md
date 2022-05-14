@@ -27,7 +27,7 @@ Corresponds to the spawn point (`ID`: 7)
 
 ### Arg 2
 
-Appears to always be 1.
+Unclear, seems to always be set to 1.
 
 ### Arg 3
 
