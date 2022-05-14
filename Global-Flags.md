@@ -11,7 +11,7 @@
 | 8 |  |
 | 9 | Skip Gulley - ? |
 | 10 | Skip Gulley - ? |
-| 11 | "Hyrule lighting, Gulley dialoge at Blacksmith" |
+| 11 | Hyrule lighting, Gulley dialogue at Blacksmith |
 | 12 |  |
 | 13 |  |
 | 14 |  |
@@ -84,7 +84,7 @@
 | 81 |  |
 | 82 |  |
 | 83 |  |
-| 84 | Enable Dampe + Seres conversation |
+| 84 | Enable Dampé + Seres conversation |
 | 85 |  |
 | 86 |  |
 | 87 |  |
