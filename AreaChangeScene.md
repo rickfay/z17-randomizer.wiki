@@ -27,7 +27,7 @@ Corresponds to the spawn point (`ID`: 7)
 
 ### Arg 2
 
-Unclear, seems to always be set to 1.
+Unclear, seems to usually be 1 except for Portals.
 
 ### Arg 3
 
