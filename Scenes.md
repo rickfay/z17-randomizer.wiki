@@ -312,7 +312,7 @@ Note: This dungeon is very out of order.
 
 # Treasure Dungeons
 
-## Hyrule Treasure Dungeons
+## Hyrule
 
 | Name | Description |
 | --- | --- |
@@ -322,7 +322,7 @@ Note: This dungeon is very out of order.
 | AttractionLight4 | Hookshot Dungeon |
 | AttractionLight5 | Tornado Rod Dungeon |
 
-## Lorule Treasure Dungeons
+## Lorule
 
 | Name | Description |
 | --- | --- |
