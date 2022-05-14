@@ -316,19 +316,19 @@ Note: This dungeon is very out of order.
 
 | Name | Description |
 | --- | --- |
-| AttractionLight1 | Eastern Ruins |
-| AttractionLight2 | Southern Ruins |
-| AttractionLight3 | Haunted Grove |
-| AttractionLight4 | Death Mountain |
-| AttractionLight5 | Sanctuary |
+| AttractionLight1 | Merge Dungeon |
+| AttractionLight2 | Flippers Dungeon |
+| AttractionLight3 | Cucco Dungeon |
+| AttractionLight4 | Hookshot Dungeon |
+| AttractionLight5 | Tornado Rod Dungeon |
 
 ## Lorule Treasure Dungeons
 
 | Name | Description |
 | --- | --- |
-| AttractionDark1 | Vacant House |
+| AttractionDark1 | Pegasus Boots Dungeon |
 | AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
-| AttractionDark3 | Misery Mire |
+| AttractionDark3 | Sand Rod Dungeon |
 
 # Treacherous Tower
 
