@@ -125,7 +125,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | CaveLight11 | Lake Hylia Dark Cave |
 | CaveLight12 | Big Fairy Cave at Eastern Ruins Entrance |
 | CaveLight13 | Waterfall Cave |
-| CaveLight14 | Some cave with 10 MassRupees that leads to Link's House Exterior? |
+| CaveLight14 | 9 Rupee Cave (Unused) |
 | CaveLight15 | Mother Maiamai Cave |
 | CaveLight16 | Blacksmith Cave |
 | CaveLight17 | Lost Woods Rumor Guy Cave |
