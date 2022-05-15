@@ -24,7 +24,7 @@
 | 22 | 0x16 | MojSwitchColor ||
 | 23 | 0x17 | TagCameraAdjuster ||
 | 24 | 0x18 | AreaChangeClip ||
-| 25 | 0x19 | MapField ||
+| 25 | 0x19 | MapField | Map (Lower Screen) |
 | 26 | 0x1A | ObjHeart ||
 | 27 | 0x1B |  ||
 | 28 | 0x1C | TagKyameronGenerator ||
