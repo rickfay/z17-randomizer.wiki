@@ -1,7 +1,5 @@
 This is a reference guide for area locations as named by the game files.
 
-There seem to be several unused generic caves with just a Treasure Chest and a loading zone to Link's House's exterior. These are denoted by *
-
 # Fields
 
 These maps show how _most_ of the FieldLight and FieldDark areas are layed out. See the tables below for a complete list.
