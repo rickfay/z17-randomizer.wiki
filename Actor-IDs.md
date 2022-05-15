@@ -101,8 +101,6 @@
 | 99 | 0x63 | MojHeartPiece ||
 | 100 | 0x64 | MojVolcanicRock ||
 | 101 | 0x65 | ObjVolcanicBomb ||
-| 101 | 0x65 | None ||
-| 101 | 0x65 | None ||
 | 102 | 0x66 | MojArrowWall ||
 | 103 | 0x67 | NpcShopManBomb ||
 | 104 | 0x68 | MassPotSkull ||
