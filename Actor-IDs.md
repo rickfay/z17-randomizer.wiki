@@ -82,7 +82,7 @@
 | 80 | 0x50 | MojLiftJumpStandL ||
 | 81 | 0x51 | EnemyShooterSpear ||
 | 82 | 0x52 | EnemySoldierGreenSpear ||
-| 83 | 0x53 | AreaEventTalk ||
+| 83 | 0x53 | AreaEventTalk | Textbox Trigger |
 | 84 | 0x54 | NpcGameStadium ||
 | 85 | 0x55 | TagOverwriteRestart ||
 | 86 | 0x56 | MassRockL ||
