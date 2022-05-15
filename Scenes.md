@@ -135,7 +135,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | CaveLight19 | Moldorm Cave |
 | CaveLight20 | Portal to Misery Mire Area Big Fairy Cave |
 | CaveLight21 | Fortune-Teller Fairy Cave |
-| CaveLight22 | * |
+| CaveLight22 | 9 Rupee Cave (Unused) |
 | CaveLight23 | * |
 | CaveLight24 | East Death Mountain Big Fairy Cave |
 | CaveLight25 | Fire Cave |
