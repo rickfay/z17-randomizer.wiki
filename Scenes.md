@@ -152,7 +152,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | CaveDark1 | Swamp Palace Foyer |
 | CaveDark2 | Haunted Grove Big Bomb Cave |
 | CaveDark3 | Swamp Big Bomb Cave |
-| CaveDark4 | "DefaultGround" ??? |
+| CaveDark4 | Square Room (Unused) |
 | CaveDark5 | Graveyard Church Cave |
 | CaveDark6 | Hinox Cave |
 | CaveDark7 | West Death Mountain Big Fairy Cave |
