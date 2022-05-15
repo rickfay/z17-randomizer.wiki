@@ -174,7 +174,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | IndoorLight1 | Link's House |
 | IndoorLight2 | Witch's Hut |
 | IndoorLight3 | Kakariko Jail Cell |
-| IndoorLight4 | Leads to Rosso's House Interior ? |
+| IndoorLight4 | Rosso's House (Cutscene) |
 | IndoorLight5 | * |
 | IndoorLight6 | Lakeside Item Shop |
 | IndoorLight7 | Zelda's Study |
