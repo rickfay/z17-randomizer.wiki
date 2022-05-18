@@ -35,13 +35,10 @@ This is mostly set to 0, with two exceptions:
 * The Inside Hyrule Castle portal uses a value of 10, which causes that portal to use the longer animation for the first time you enter Lorule.
 * The portal south of Eastern Ruins uses a value of 1, but the reason is unclear.
 
-### Args 4 + 5
-
-Unknown, appears set to 4 for all portals that aren't inside Hyrule Castle or Lorule Castle
 
 ### Args 6 + 7
 
-These two arguments are for the flags controlling the portal icons on the bottom screen. The convention used seems to be to place the entrance portal flag in argument 6 and the destination portal flag in argument 7, and then both are activated once the screen transition is activated.
+These two arguments are for the flags controlling the portal icons on the bottom screen. The convention used seems to be to place the destination portal flag in argument 6 and the entrance portal flag in argument 7, and then both are activated once the screen transition is activated.
 
 ### Args 10 + 11 - Destination Scene
 
@@ -84,56 +81,216 @@ Examples:
 | 25 | EnemyAttackM |
 | 26 | EnemyAttackL |
 
-### Arg 12
-
-Unknown, always 0
-
-### Arg 13
-
-Unknown, always 0.0 (float value)
-
 # Loading Zone Data
 
-#### How this information is organized
+**How this information is organized:**
 
-The arguments provided with each location are those that will bring the player _to_ the Destination Scene at the portal with the Destination UNQ. If you look in the game files you may be confused as portal AreaChangeScene objects do not contain their own coordinates, but those of their destination. I've chosen to organize them this way for usability purposes.
+- The Scene and UNQ columns combine to identify a specific loading zone in the game.
 
-## Portals
+- Every loading zone in the game, except hole entrances, has a matching spawn point at roughly the same location. The 0/10/11 arguments provided are the coordinates that will bring the player to each loading zone's matching spawn point. Note that this is not how the coordinates are found in the game files, where instead coordinates for a destination will be found in a different scene.
 
-### Hyrule
+- Portals have an additional flag to activate their matching icon on the bottom screen.
 
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Outside Link's House | 20 | 5 | 2 | 0 | 4 | 4 | 832 | 802 | 0 | 0 | 0 | 26 | 0 | 0.0 | FieldLight 27 | 68 |
-| Southern Ruins Pillar | 20 | 5 | 8 | 0 | 4 | 4 | 856 | 826 | 0 | 0 | 0 | 32 | 0 | 0.0 | FieldLight 33 | 298 |
-| To Misery Mire | 3 | 5 | 2 | 0 | 4 | 4 | 841 | 811 | 0 | 0 | 0 | 36 | 0 | 0.0 | FieldLight 37 | 29 |
-| Haunted Grove Upper Portal | 20 | 5 | 8 | 0 | 4 | 4 | 834 | 804 | 0 | 0 | 0 | 31 | 0 | 0.0 | FieldLight 32 | 56 |
-| Haunted Grove Lower Portal | 21 | 5 | 8 | 0 | 4 | 4 | 833 | 803 | 0 | 0 | 0 | 31 | 0 | 0.0 | FieldLight 32 | 60 |
-| Lake Hylia South West Portal | 20 | 5 | 2 | 0 | 4 | 4 | 851 | 821 | 0 | 0 | 0 | 34 | 0 | 0.0 | FieldLight 35 | 76 |
-| Portal by Bird Guy Bridge | 5 | 5 | 2 | 0 | 4 | 4 | 850 | 820 | 0 | 0 | 0 | 28 | 0 | 0.0 | FieldLight 29 | 46 |
-| Back of Sahasrahla's House | 13 | 5 | 8 | 0 | 4 | 4 | 839 | 809 | 0 | 0 | 0 | 15 | 0 | 0.0 | FieldLight 16 | 275 |
-| Stylish Woman's House | 1 | 5 | 6 | 0 | 4 | 4 | 831 | 801 | 0 | 0 | 2 | 13 | 0 | 0.0 | IndoorLight 14 | 7 |
-| Inside Sanctuary | 3 | 5 | 10 | 0 | 4 | 4 | 853 | 823 | 0 | 0 | 2 | 10 | 0 | 0.0 | IndoorLight 11 | 21 |
-| Sanctuary Cave | 20 | 5 | 2 | 0 | 4 | 4 | 854 | 824 | 0 | 0 | 0 | 11 | 0 | 0.0 | FieldLight 12 | 107 |
-| Lost Woods Pillar | 25 | 5 | 6 | 0 | 4 | 4 | 838 | 808 | 0 | 0 | 0 | 0 | 0 | 0.0 | FieldLight 1 | 227 |
-| Inside Rosso's House | 1 | 5 | 6 | 0 | 4 | 4 | 840 | 810 | 0 | 0 | 2 | 9 | 0 | 0.0 | IndoorLight 10 | 19 |
-| Behind Waterfall | 4 | 5 | 2 | 0 | 4 | 4 | 835 | 805 | 0 | 0 | 0 | 12 | 0 | 0.0 | FieldLight 13 | 30 |
-| Near Hyrule Hotfoot | 2 | 5 | 2 | 0 | 4 | 4 | 852 | 822 | 0 | 0 | 0 | 35 | 0 | 0.0 | FieldLight 36 | 30 |
-| Eastern Ruins South Portal | 20 | 5 | 2 | 0 | 4 | 4 | 837 | 807 | 0 | 0 | 0 | 29 | 0 | 0.0 | FieldLight 30 | 54 |
-| Eastern Ruins Pillar Portal | 4 | 5 | 8 | 0 | 4 | 4 | 836 | 806 | 0 | 0 | 0 | 21 | 0 | 0.0 | FieldLight 22 | 33 |
-| South of Zora's Domain | 20 | 5 | 4 | 0 | 4 | 4 | 857 | 827 | 0 | 0 | 0 | 14 | 0 | 0.0 | FieldLight 15 | 41 |
-| Death Mountain 1st Portal | 20 | 5 | 2 | 0 | 4 | 4 | 848 | 818 | 0 | 0 | 0 | 2 | 0 | 0.0 | FieldLight 3 | 361 |
-| Rosso's Ore Mine | 8 | 5 | 6 | 0 | 4 | 4 | 855 | 825 | 0 | 0 | 0 | 3 | 0 | 0.0 | FieldLight 4 | 111 |
-| Death Mountain Island Portal | 7 | 5 | 2 | 0 | 4 | 4 | 849 | 819 | 0 | 0 | 0 | 3 | 0 | 0.0 | FieldLight 4 | 65 |
-| Desert ??? Portal | 7 | 5 | 2 | 0 | 4 | 4 | 846 | 816 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 16 |
-| Desert ??? Portal | 10 | 5 | 2 | 0 | 4 | 4 | 847 | 817 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 40 |
-| Desert ??? Portal | 11 | 5 | 10 | 0 | 4 | 4 | 843 | 813 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 41 |
-| Desert ??? Portal | 12 | 5 | 10 | 0 | 4 | 4 | 842 | 812 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 42 |
-| Desert ??? Portal | 13 | 5 | 2 | 0 | 4 | 4 | 844 | 814 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 43 |
-| Desert ??? Portal | 15 | 5 | 2 | 0 | 4 | 4 | 845 | 815 | 0 | 0 | 0 | 30 | 0 | 0.0 | FieldLight 31 | 45 |
-| Inside Hyrule Castle | 3 | 5 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 6 | 0 | 0.0 | IndoorLight 7 | 10 |
+## Hyrule
 
-### Lorule
+| Destination | Type | Scene | UNQ | 0 | 10 | 11 | Portal Flag |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Amida Cave Lower | Entrance_H | FieldLight3 | 94 | 8 | 0 | 2 | - |
+| Amida Cave Lower | Exit_H | CaveLight2 | 50 | 0 | 4 | 1 | - |
+| Amida Cave Middle Left | Entrance_H | FieldLight3 | 190 | 21 | 0 | 2 | - |
+| Amida Cave Middle Left | Exit_H | CaveLight2 | 66 | 21 | 4 | 1 | - |
+| Amida Cave Middle Right | Entrance_H | FieldLight3 | 193 | 22 | 0 | 2 | - |
+| Amida Cave Middle Right | Exit_H | CaveLight2 | 99 | 22 | 4 | 1 | - |
+| Amida Cave Top | Entrance_H | FieldLight3 | 195 | 23 | 0 | 2 | - |
+| Amida Cave Top | Exit_H | CaveLight2 | 70 | 23 | 4 | 1 | - |
+| Bee Guy's House | Entrance_H | FieldLight16 | 208 | 11 | 0 | 15 | - |
+| Bee Guy's House | Exit_H | IndoorLight17 | 5 | 0 | 2 | 16 | - |
+| Blacksmith | Entrance_H | FieldLight21 | 79 | 4 | 0 | 21 | - |
+| Blacksmith | Exit_H | IndoorLight19 | 2 | 0 | 2 | 18 | - |
+| Blacksmith Cave | Entrance_H | FieldLight21 | 150 | 6 | 0 | 20 | - |
+| Blacksmith Cave | Exit_H | CaveLight16 | 4 | 0 | 4 | 15 | - |
+| Cucco Dungeon | Entrance_H | FieldLight32 | 62 | 3 | 0 | 31 | - |
+| Cucco Dungeon | Exit_H | AttractionLight3 | 12 | 0 | 22 | 2 | - |
+| Cucco House Front | Entrance_H | FieldLight16 | 403 | 18 | 0 | 15 | - |
+| Cucco House Front | Exit_H | IndoorLight9 | 4 | 0 | 2 | 8 | - |
+| Cucco House Rear | Rear_Entrance_H | FieldLight16 | 404 | 19 | 0 | 15 | - |
+| Cucco House Rear | Rear_Exit_H | IndoorLight9 | 5 | 1 | 2 | 8 | - |
+| Death Mountain West | Portal_H | FieldLight3 | 361 | 20 | 0 | 2 | 818 |
+| Desert Fairy Cave | Entrance_H | FieldLight31 | 63 | 17 | 0 | 30 | - |
+| Desert Fairy Cave | Exit_H | CaveLight8 | 5 | 0 | 4 | 7 | - |
+| Desert Left Pillar Portal | Portal_H | FieldLight31 | 41 | 11 | 0 | 30 | 813 |
+| Desert Middle Portal | Portal_H | FieldLight31 | 43 | 13 | 0 | 30 | 814 |
+| Desert North Portal | Portal_H | FieldLight31 | 40 | 10 | 0 | 30 | 817 |
+| Desert Palace 1F | Entrance_H | FieldLight31 | 10 | 2 | 0 | 30 | - |
+| Desert Palace 1F | Exit_H | DungeonSand1 | 38 | 0 | 18 | 0 | - |
+| Desert Palace 1F Side | Entrance_H | FieldLight31 | 12 | 4 | 0 | 30 | - |
+| Desert Palace 1F Side | Exit_H | DungeonSand1 | 36 | 16 | 18 | 0 | - |
+| Desert Palace 2F | Entrance_H | FieldLight31 | 19 | 5 | 0 | 30 | - |
+| Desert Palace 2F | Exit_H | DungeonSand2 | 11 | 0 | 18 | 1 | - |
+| Desert Palace 3F | Entrance_H | FieldLight31 | 21 | 6 | 0 | 30 | - |
+| Desert Palace 3F | Exit_H | DungeonSand3 | 20 | 9 | 18 | 2 | - |
+| Desert Right Pillar Portal | Portal_H | FieldLight31 | 42 | 12 | 0 | 30 | 812 |
+| Desert SW Portal | Portal_H | FieldLight31 | 45 | 15 | 0 | 30 | 815 |
+| DM Big Fairy Cave | Entrance_H | FieldLight4 | 56 | 6 | 0 | 3 | - |
+| DM Big Fairy Cave | Exit_H | CaveLight24 | 5 | 0 | 4 | 23 | - |
+| DM Bomb Cave | Entrance_H | FieldLight3 | 184 | 12 | 0 | 2 | - |
+| DM Bomb Cave | Exit_H | CaveLight3 | 51 | 2 | 4 | 2 | - |
+| DM Fairy Cave | Entrance_H | FieldLight3 | 188 | 14 | 0 | 2 | - |
+| DM Fairy Cave | Exit_H | CaveLight3 | 53 | 4 | 4 | 2 | - |
+| DM Weather Vane Cave | Entrance_H | FieldLight3 | 183 | 13 | 0 | 2 | - |
+| DM Weather Vane Cave | Exit_H | CaveLight3 | 50 | 3 | 4 | 2 | - |
+| Donkey Cave Ledge | Entrance_H | FieldLight3 | 83 | 6 | 0 | 2 | - |
+| Donkey Cave Ledge | Exit_H | CaveLight1 | 62 | 1 | 4 | 0 | - |
+| Donkey Cave Lower | Entrance_H | FieldLight3 | 82 | 5 | 0 | 2 | - |
+| Donkey Cave Lower | Exit_H | CaveLight1 | 64 | 0 | 4 | 0 | - |
+| Donkey Cave Top | Entrance_H | FieldLight3 | 84 | 7 | 0 | 2 | - |
+| Donkey Cave Top | Exit_H | CaveLight1 | 63 | 2 | 4 | 0 | - |
+| Eastern Big Fairy Cave | Entrance_H | FieldLight29 | 49 | 4 | 0 | 29 | - |
+| Eastern Big Fairy Cave | Exit_H | CaveLight12 | 5 | 0 | 4 | 11 | - |
+| Eastern Bomb Cave Bottom | Entrance_H | FieldLight20 | 161 | 7 | 0 | 19 | - |
+| Eastern Bomb Cave Bottom | Exit_H | CaveLight29 | 3 | 0 | 4 | 28 | - |
+| Eastern Bomb Cave Top | Entrance_H | FieldLight20 | 160 | 6 | 0 | 19 | - |
+| Eastern Bomb Cave Top | Exit_H | CaveLight29 | 4 | 1 | 4 | 28 | - |
+| Eastern Cave | Entrance_H | FieldLight20 | 162 | 8 | 0 | 19 | - |
+| Eastern Cave | Exit_H | CaveLight30 | 3 | 0 | 4 | 29 | - |
+| Eastern Cave | Rear_Entrance_H | FieldLight14 | 75 | 4 | 0 | 13 | - |
+| Eastern Cave | Rear_Exit_H | CaveLight30 | 4 | 1 | 4 | 29 | - |
+| Eastern Fairy Cave | Entrance_H | FieldLight30 | 71 | 0 | 0 | 29 | - |
+| Eastern Fairy Cave | Exit_H | CaveLight10 | 5 | 0 | 4 | 9 | - |
+| Eastern Palace | Entrance_H | FieldLight20 | 36 | 0 | 0 | 19 | - |
+| Eastern Palace | Exit_H | DungeonEast1 | 31 | 0 | 9 | 0 | - |
+| Eastern Ruins Pillar Portal | Portal_H | FieldLight22 | 33 | 4 | 0 | 21 | 806 |
+| Eastern Ruins SE Portal | Portal_H | FieldLight30 | 54 | 20 | 0 | 29 | 807 |
+| Fire Cave Bottom | Entrance_H | FieldLight4 | 54 | 5 | 0 | 3 | - |
+| Fire Cave Bottom | Exit_H | CaveLight25 | 108 | 6 | 4 | 24 | - |
+| Fire Cave Middle Left | Entrance_H | FieldLight4 | 52 | 3 | 0 | 3 | - |
+| Fire Cave Middle Left | Exit_H | CaveLight25 | 106 | 4 | 4 | 24 | - |
+| Fire Cave Middle Right | Entrance_H | FieldLight4 | 53 | 4 | 0 | 3 | - |
+| Fire Cave Middle Right | Exit_H | CaveLight25 | 107 | 5 | 4 | 24 | - |
+| Fire Cave Top | Entrance_H | FieldLight4 | 51 | 2 | 0 | 3 | - |
+| Fire Cave Top | Exit_H | CaveLight25 | 105 | 0 | 4 | 24 | - |
+| Flippers Dungeon | Entrance_H | FieldLight33 | 330 | 0 | 0 | 32 | - |
+| Flippers Dungeon | Exit_H | AttractionLight2 | 9 | 0 | 22 | 1 | - |
+| Floating Island Portal | Portal_H | FieldLight4 | 65 | 7 | 0 | 3 | 819 |
+| Fortune-Teller | Entrance_H | FieldLight9 | 68 | 4 | 0 | 8 | - |
+| Fortune-Teller | Exit_H | IndoorLight18 | 5 | 0 | 2 | 17 | - |
+| Fortune-Teller Fairy Cave | Entrance_H | FieldLight9 | 92 | 5 | 0 | 8 | - |
+| Fortune-Teller Fairy Cave | Exit_H | CaveLight21 | 3 | 0 | 4 | 20 | - |
+| Fortune's Choice | Entrance_H | FieldLight16 | 283 | 14 | 0 | 15 | - |
+| Fortune's Choice | Exit_H | IndoorLight20 | 5 | 0 | 2 | 19 | - |
+| Graveyard Ledge Portal | Portal_H | FieldLight12 | 107 | 20 | 0 | 11 | 824 |
+| Hookshot Dungeon | Entrance_H | FieldLight5 | 48 | 0 | 0 | 4 | - |
+| Hookshot Dungeon | Exit_H | AttractionLight4 | 3 | 0 | 22 | 3 | - |
+| House of Gales | Entrance_H | FieldLight35 | 43 | 0 | 0 | 34 | - |
+| House of Gales | Exit_H | DungeonWind1 | 305 | 0 | 10 | 0 | - |
+| Hyrule Castle Front Door | Entrance_H | FieldLight18 | 160 | 10 | 0 | 17 | - |
+| Hyrule Castle Front Door | Exit_H | IndoorLight12 | 17 | 0 | 2 | 11 | - |
+| Hyrule Castle Lower Left | Entrance_H | FieldLight18 | 374 | 16 | 0 | 17 | - |
+| Hyrule Castle Lower Left | Exit_H | IndoorLight12 | 50 | 16 | 2 | 11 | - |
+| Hyrule Castle Lower Right | Entrance_H | FieldLight18 | 375 | 15 | 0 | 17 | - |
+| Hyrule Castle Lower Right | Exit_H | IndoorLight12 | 51 | 15 | 2 | 11 | - |
+| Hyrule Castle Upper Left | Entrance_H | FieldLight18 | 159 | 12 | 0 | 17 | - |
+| Hyrule Castle Upper Left | Exit_H | IndoorLight12 | 19 | 7 | 2 | 11 | - |
+| Hyrule Castle Upper Right | Entrance_H | FieldLight18 | 154 | 11 | 0 | 17 | - |
+| Hyrule Castle Upper Right | Exit_H | IndoorLight12 | 18 | 5 | 2 | 11 | - |
+| Hyrule Hotfoot Portal | Portal_H | FieldLight36 | 30 | 2 | 0 | 35 | 822 |
+| Ice Rod Cave Left | Entrance_H | FieldLight36 | 34 | 16 | 0 | 35 | - |
+| Ice Rod Cave Left | Exit_H | CaveLight9 | 10 | 1 | 4 | 8 | - |
+| Ice Rod Cave Right | Entrance_H | FieldLight36 | 24 | 15 | 0 | 35 | - |
+| Ice Rod Cave Right | Exit_H | CaveLight9 | 5 | 0 | 4 | 8 | - |
+| Inside Hyrule Castle | Entrance_H | FieldLight18 | 155 | 0 | 0 | 17 | - |
+| Inside Hyrule Castle | Exit_H | DungeonCastle1 | 15 | 0 | 12 | 0 | - |
+| Kakariko Item Shop | Entrance_H | FieldLight16 | 269 | 9 | 0 | 15 | - |
+| Kakariko Item Shop | Exit_H | IndoorLight8 | 5 | 0 | 2 | 7 | - |
+| Kakariko Jail | Entrance_H | FieldLight16 | 396 | 17 | 0 | 15 | - |
+| Kakariko Jail | Exit_H | IndoorLight3 | 4 | 0 | 2 | 2 | - |
+| Kakariko Well | Entrance_H | FieldLight16 | 278 | 15 | 0 | 15 | - |
+| Kakariko Well | Exit_H | CaveLight4 | 7 | 0 | 4 | 3 | - |
+| Kakariko Well | Hole_Entrance_H | FieldLight16 | 277 | - | - | - | - |
+| Kakariko Well | Hole_Exit_H | CaveLight4 | - | 1 | 4 | 3 | - |
+| Lake Dark Cave | Entrance_H | FieldLight35 | 135 | 7 | 0 | 34 | - |
+| Lake Dark Cave | Exit_H | CaveLight11 | 7 | 0 | 4 | 10 | - |
+| Lake Hylia Portal | Portal_H | FieldLight35 | 76 | 20 | 0 | 34 | 821 |
+| Lakeside Item Shop | Entrance_H | FieldLight35 | 86 | 6 | 0 | 34 | - |
+| Lakeside Item Shop | Exit_H | IndoorLight6 | 5 | 0 | 2 | 5 | - |
+| Lost Woods | Portal_H | FieldLight1 | 227 | 25 | 0 | 0 | 808 |
+| Lower Paradox Portal | Portal_H | FieldLight32 | 60 | 21 | 0 | 31 | 803 |
+| Maiamai Cave | Entrance_H | FieldLight35 | 140 | 8 | 0 | 34 | - |
+| Maiamai Cave | Exit_H | CaveLight15 | 4 | 0 | 4 | 14 | - |
+| Merge Dungeon | Entrance_H | FieldLight20 | 164 | 2 | 0 | 19 | - |
+| Merge Dungeon | Exit_H | AttractionLight1 | 3 | 0 | 22 | 0 | - |
+| Milk Bar | Entrance_H | FieldLight16 | 271 | 12 | 0 | 15 | - |
+| Milk Bar | Exit_H | IndoorLight15 | 5 | 0 | 2 | 14 | - |
+| Moldorm Cave Bottom | Entrance_H | FieldLight6 | 10 | 3 | 0 | 5 | - |
+| Moldorm Cave Bottom | Exit_H | CaveLight19 | 4 | 0 | 4 | 18 | - |
+| Moldorm Cave Ledge | Entrance_H | FieldLight6 | 138 | 4 | 0 | 5 | - |
+| Moldorm Cave Ledge | Exit_H | CaveLight19 | 13 | 2 | 4 | 18 | - |
+| Moldorm Cave Top | Entrance_H | FieldLight3 | 12 | 0 | 0 | 2 | - |
+| Moldorm Cave Top | Exit_H | CaveLight19 | 5 | 1 | 4 | 18 | - |
+| Outside Ravio's Shop | Portal_H | FieldLight27 | 68 | 20 | 0 | 26 | 802 |
+| Portal behind Sahasrahla's House | Portal_H | FieldLight16 | 275 | 13 | 0 | 15 | 809 |
+| Portal to Misery Mire | Portal_H | FieldLight37 | 29 | 3 | 0 | 36 | 811 |
+| Ravio's Shop | Entrance_H | FieldLight27 | 51 | 5 | 0 | 26 | - |
+| Ravio's Shop | Exit_H | IndoorLight1 | 24 | 1 | 2 | 0 | - |
+| River Portal | Portal_H | FieldLight29 | 46 | 5 | 0 | 28 | 820 |
+| Rosso Cave | Entrance_H | FieldLight2 | 95 | 3 | 0 | 1 | - |
+| Rosso Cave | Exit_H | CaveLight6 | 7 | 0 | 4 | 5 | - |
+| Rosso's House | Entrance_H | FieldLight2 | 88 | 0 | 0 | 1 | - |
+| Rosso's House (duplicate?) | Entrance_H | FieldLight2 | 136 | 0 | 0 | 1 | - |
+| Rosso's House | Exit_H | IndoorLight10 | 5 | 0 | 2 | 9 | - |
+| Rosso's House | Portal_H | IndoorLight10 | 19 | 1 | 2 | 9 | 810 |
+| Rosso's Ore Mine Portal | Portal_H | FieldLight4 | 111 | 8 | 0 | 3 | 825 |
+| Rumor Guy Cave | Entrance_H | FieldLight1 | 233 | 5 | 0 | 0 | - |
+| Rumor Guy Cave | Exit_H | CaveLight17 | 3 | 0 | 4 | 16 | - |
+| Runaway Item-Seller Cave | Entrance_H | FieldLight33 | 314 | 7 | 0 | 32 | - |
+| Runaway Item-Seller Cave | Exit_H | CaveLight27 | 3 | 0 | 4 | 26 | - |
+| Sahasrahla's House Left | Entrance_H | FieldLight16 | 262 | 8 | 0 | 15 | - |
+| Sahasrahla's House Left | Exit_H | IndoorLight16 | 11 | 1 | 2 | 15 | - |
+| Sahasrahla's House Right | Entrance_H | FieldLight16 | 258 | 7 | 0 | 15 | - |
+| Sahasrahla's House Right | Exit_H | IndoorLight16 | 4 | 0 | 2 | 15 | - |
+| Sanctuary | Entrance_H | FieldLight11 | 103 | 0 | 0 | 10 | - |
+| Sanctuary | Exit_H | IndoorLight11 | 7 | 1 | 2 | 10 | - |
+| Sanctuary Gravestone | Entrance_H | FieldLight12 | 75 | 3 | 0 | 11 | - |
+| Sanctuary Gravestone | Exit_H | CaveLight18 | 106 | 0 | 4 | 17 | - |
+| Sanctuary Portal | Portal_H | IndoorLight11 | 21 | 3 | 2 | 10 | 823 |
+| Sanctuary Portal Cave | Entrance_H | FieldLight12 | 125 | 4 | 0 | 11 | - |
+| Sanctuary Portal Cave | Exit_H | CaveLight5 | 4 | 0 | 4 | 4 | - |
+| Southern Ruins Big Fairy Cave | Entrance_H | FieldLight37 | 44 | 4 | 0 | 36 | - |
+| Southern Ruins Big Fairy Cave | Exit_H | CaveLight20 | 5 | 0 | 4 | 19 | - |
+| Southern Ruins Bomb Cave | Entrance_H | FieldLight33 | 319 | 8 | 0 | 32 | - |
+| Southern Ruins Bomb Cave | Exit_H | CaveLight28 | 10 | 0 | 4 | 27 | - |
+| Southern Ruins Fairy Cave | Entrance_H | FieldLight33 | 303 | 6 | 0 | 32 | - |
+| Southern Ruins Fairy Cave | Exit_H | CaveLight26 | 5 | 0 | 4 | 25 | - |
+| Southern Ruins Pillar Cave | Entrance_H | FieldLight33 | 316 | 9 | 0 | 32 | - |
+| Southern Ruins Pillar Cave | Exit_H | CaveLight28 | 11 | 1 | 4 | 27 | - |
+| Southern Ruins Pillar Portal | Portal_H | FieldLight33 | 298 | 20 | 0 | 32 | 826 |
+| Spectacle Rock Left | Entrance_H | FieldLight3 | 305 | 26 | 0 | 2 | - |
+| Spectacle Rock Left | Exit_H | CaveLight3 | 87 | 6 | 4 | 2 | - |
+| Spectacle Rock Right | Entrance_H | FieldLight3 | 307 | 25 | 0 | 2 | - |
+| Spectacle Rock Right | Exit_H | CaveLight3 | 85 | 5 | 4 | 2 | - |
+| Stylish Woman Portal | Portal_H | IndoorLight14 | 7 | 1 | 2 | 13 | 801 | - |
+| Stylish Woman's House | Entrance_H | FieldLight16 | 206 | 10 | 0 | 15 | - |
+| Stylish Woman's House (duplicate?) | Entrance_H | FieldLight16 | 272 | 10 | 0 | 15 | - |
+| Stylish Woman's House | Exit_H | IndoorLight14 | 5 | 0 | 2 | 13 | - |
+| Tornado Rod Dungeon | Entrance_H | FieldLight13 | 37 | 0 | 0 | 12 | - |
+| Tornado Rod Dungeon | Exit_H | AttractionLight5 | 3 | 0 | 22 | 4 | - |
+| Tower of Hera | Entrance_H | FieldLight3 | 14 | 3 | 0 | 2 | - |
+| Tower of Hera | Exit_H | DungeonHera1 | 758 | 0 | 11 | 0 | - |
+| Upper Paradox Portal | Portal_H | FieldLight32 | 56 | 20 | 0 | 31 | 804 |
+| Waterfall Portal | Portal_H | FieldLight13 | 30 | 4 | 0 | 12 | 805 |
+| Witch's Hut | Entrance_H | FieldLight14 | 48 | 3 | 0 | 13 | - |
+| Witch's Hut | Exit_H | IndoorLight2 | 8 | 0 | 2 | 1 | - |
+| Woman's House | Entrance_H | FieldLight16 | 284 | 16 | 0 | 15 | - |
+| Woman's House | Exit_H | IndoorLight21 | 5 | 0 | 2 | 20 | - |
+| Zaganaga Portal | Portal_H | FieldLight31 | 16 | 7 | 0 | 30 | 816 |
+| Zelda's Study Portal | Portal_H | IndoorLight7 | 10 | 3 | 2 | 6 | - |
+| Zora's Domain | Entrance_H | FieldLight7 | 13 | 0 | 0 | 6 | - |
+| Zora's Domain | Exit_H | CaveLight7 | 112 | 0 | 4 | 6 | - |
+| Zora's Domain Portal | Portal_H | FieldLight15 | 41 | 20 | 0 | 14 | 827 | 
+
+## Lorule
+
+(update incoming...)
 
 | Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,18 +322,3 @@ The arguments provided with each location are those that will bring the player _
 | Misery Mire ?? Portal | 13 | 5 | 1 | 0 | 4 | 4 | 814 | 844 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 56 |
 | Misery Mire ?? Portal | 15 | 5 | 1 | 0 | 4 | 4 | 815 | 845 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 58 |
 | Inside Lorule Castle | 1 | 5 | 9 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 0 | 0.0 | IndoorDark 5 | 14 |
-
-## Entrances & Exits
-
-### IndoorLight1
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ravio's Shop Exit | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | IndoorLight1 | 24 |
-
-### FieldLight27
-
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ravio's Shop Entrance | 5 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 26 | 0 | FieldLight27 | 51 |
-
-more to come...
