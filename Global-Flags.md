@@ -801,63 +801,63 @@
 | 798 |  |
 | 799 |  |
 | 800 |  |
-| 801 |  |
-| 802 |  |
-| 803 |  |
-| 804 |  |
-| 805 |  |
-| 806 |  |
-| 807 |  |
-| 808 |  |
-| 809 |  |
-| 810 |  |
-| 811 |  |
-| 812 |  |
-| 813 |  |
-| 814 |  |
-| 815 |  |
-| 816 |  |
-| 817 |  |
-| 818 |  |
-| 819 |  |
-| 820 |  |
-| 821 |  |
-| 822 |  |
-| 823 |  |
-| 824 |  |
-| 825 |  |
-| 826 |  |
-| 827 |  |
+| 801 | Stylish Woman Portal Icon |
+| 802 | Outside Ravio's Shop Portal Icon |
+| 803 | Hyrule Lower Paradox Portal Icon |
+| 804 | Hyrule Upper Paradox Portal Icon |
+| 805 | Hyrule Waterfall Portal Icon |
+| 806 | Eastern Ruins Pillar Portal Icon |
+| 807 | Eastern Ruins SE Portal Icon |
+| 808 | Lost Woods Portal Icon |
+| 809 | Portal behind Sahasrahla's House Icon |
+| 810 | Rosso's House Portal Icon |
+| 811 | Portal to Misery Mire Icon |
+| 812 | Desert Right Pillar Portal Icon |
+| 813 | Desert Left Pillar Portal Icon |
+| 814 | Desert Middle Portal Icon |
+| 815 | Desert SW Portal Icon |
+| 816 | Hyrule Zaganaga Portal Icon |
+| 817 | Desert North Portal Icon |
+| 818 | Death Mountain West Portal Icon |
+| 819 | Hyrule Floating Island Portal Icon |
+| 820 | Hyrule River Portal Icon |
+| 821 | Lake Hylia Portal Icon |
+| 822 | Hyrule Hotfoot Portal Icon |
+| 823 | Sanctuary Portal Icon |
+| 824 | Hyrule Graveyard Ledge Portal Icon |
+| 825 | Hyrule Rosso's Ore Mine Portal Icon |
+| 826 | Hyrule Southern Ruins Pillar Portal Icon |
+| 827 | Zora's Domain Portal Icon |
 | 828 |  |
 | 829 |  |
 | 830 |  |
-| 831 |  |
-| 832 |  |
-| 833 |  |
-| 834 |  |
-| 835 |  |
-| 836 |  |
-| 837 |  |
-| 838 |  |
-| 839 |  |
-| 840 |  |
-| 841 |  |
-| 842 |  |
-| 843 |  |
-| 844 |  |
-| 845 |  |
-| 846 |  |
-| 847 |  |
-| 848 |  |
-| 849 |  |
-| 850 |  |
-| 851 |  |
-| 852 |  |
-| 853 |  |
-| 854 |  |
-| 855 |  |
-| 856 |  |
-| 857 |  |
+| 831 | Thieves' Town Portal Icon |
+| 832 | Vacant House Portal Icon |
+| 833 | Lorule Upper Paradox Portal Icon |
+| 834 | Lorule Lower Paradox Portal Icon |
+| 835 | Lorule Waterfall Portal Icon |
+| 836 | Dark Ruins Pillar Portal Icon |
+| 837 | SE Dark Maze Portal Icon |
+| 838 | Skull Woods Pillar Portal Icon |
+| 839 | Skull Woods House Portal Icon |
+| 840 | Dark Cucco Shack Portal Icon |
+| 841 | Misery Mire Entrance Portal Icon |
+| 842 | Mire Right Pillar Portal Icon |
+| 843 | Mire Left Pillar Portal Icon |
+| 844 | Mire Middle Portal Icon |
+| 845 | Mire SW Portal Icon |
+| 846 | Lorule Zaganaga Portal Icon |
+| 847 | Mire North Portal Icon |
+| 848 | West DM Portal Icon |
+| 849 | Lorule Floating Island Portal Icon |
+| 850 | Lorule River Portal Icon |
+| 851 | Lake Lolia Portal Icon |
+| 852 | Lorule Coldfoot Portal Icon |
+| 853 | Lorule Graveyard Cave Portal Icon |
+| 854 | Lorule Graveyard Ledge Portal Icon |
+| 855 | Lorule Rosso's Ore Mine Portal Icon |
+| 856 | Lorule Southern Ruins Pillar Portal Icon |
+| 857 | Ku's Domain Portal Icon |
 | 858 |  |
 | 859 |  |
 | 860 |  |
