@@ -288,35 +288,118 @@ Examples:
 
 ## Lorule
 
-(update incoming...)
+| Description | Type | Scene | UNQ | 0 | 10 | 11 | Portal Flag |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Big Bomb Flower Shop | Entrance_L | FieldDark24 | 45 | 0 | 1 | 23 | - |
+| Big Bomb Flower Shop | Exit_L | IndoorDark3 | 32 | 1 | 3 | 2 | - |
+| Boots Dungeon | Hole_Entrance_L | FieldDark26 | 43 | 4 | 1 | 25 | - |
+| Boots Dungeon | Warp_Exit_L | AttractionDark1 | 25 | 0 | 23 | 0 | - |
+| Church Cave | Entrance_L | FieldLight11 | 11 | 3 | 1 | 10 | - |
+| Church Cave | Exit_L | CaveDark5 | 4 | 0 | 5 | 4 | - |
+| Dark Cucco Shack Portal | Portal_L | FieldDark2 | 135 | 3 | 1 | 1 | 840 |
+| Dark Maze Big Fairy Cave | Entrance_L | FieldDark30 | 38 | 2 | 1 | 29 | - |
+| Dark Maze Big Fairy Cave | Exit_L | CaveDark13 | 5 | 0 | 5 | 12 | - |
+| Dark Palace | Entrance_L | FieldDark20 | 36 | 5 | 1 | 19 | - |
+| Dark Palace | Exit_L | DungeonDark2 | 151 | 0 | 13 | 1 | - |
+| Dark Ruins Pillar Portal | Portal_L | FieldDark22 | 26 | 4 | 1 | 21 | 836 |
+| Dark Sanctuary | Entrance_L | FieldDark12 | 130 | 10 | 1 | 11 | - |
+| Dark Sanctuary | Exit_L | AttractionDark2 | 106 | 0 | 23 | 1 | - |
+| Floating Island Portal | Portal_L | FieldDark4 | 29 | 3 | 1 | 3 | 849 |
+| Floating Island Stairs | Rear_Entrance_L | FieldDark4 | 57 | 4 | 1 | 3 | - |
+| Floating Island Stairs | Rear_Exit_L | CaveDark9 | 198 | 4 | 5 | 8 | - |
+| Graveyard Cave Portal | Portal_L | CaveDark5 | 8 | 3 | 5 | 4 | 853 |
+| Graveyard Ledge Portal | Portal_L | FieldDark12 | 20 | 20 | 1 | 11 | 854 |
+| Haunted Grove Big Bomb Cave | Entrance_L | FieldDark32 | 91 | 3 | 1 | 31 | - |
+| Haunted Grove Big Bomb Cave | Exit_L | CaveDark2 | 7 | 0 | 5 | 1 | - |
+| Hilda's Study Portal | Portal_L | IndoorDark5 | 14 | 1 | 3 | 4 | - |
+| Hinox Cave | Entrance_L | FieldDark15 | 73 | 3 | 1 | 14 | - |
+| Hinox Cave | Exit_L | CaveDark6 | 3 | 0 | 5 | 5 | - |
+| Ice Cave Bottom | Entrance_L | FieldDark4 | 59 | 6 | 1 | 3 | - |
+| Ice Cave Bottom | Exit_L | CaveDark9 | 108 | 0 | 5 | 8 | - |
+| Ice Cave Middle Left | Entrance_L | FieldDark4 | 60 | 0 | 1 | 3 | - |
+| Ice Cave Middle Left | Exit_L | CaveDark9 | 106 | 2 | 5 | 8 | - |
+| Ice Cave Middle Right | Entrance_L | FieldDark4 | 86 | 1 | 1 | 3 | - |
+| Ice Cave Middle Right | Exit_L | CaveDark9 | 107 | 1 | 5 | 8 | - |
+| Ice Cave Top | Entrance_L | FieldDark4 | 58 | 5 | 1 | 3 | - |
+| Ice Cave Top | Exit_L | CaveDark9 | 105 | 5 | 5 | 8 | - |
+| Ice Ruins | Entrance_L | FieldDark5 | 14 | 0 | 1 | 4 | - |
+| Ice Ruins | Exit_L | DungeonIce1 | 21 | 0 | 17 | 0 | - |
+| Ku's Domain Portal | Portal_L | FieldDark15 | 110 | 0 | 1 | 14 | 857 |
+| Lake Lolia Item Shop | Entrance_L | FieldDark35 | 79 | 5 | 1 | 34 | - |
+| Lake Lolia Item Shop | Exit_L | IndoorDark9 | 1 | 0 | 3 | 8 | - |
+| Lake Lolia Portal | Portal_L | FieldDark35 | 30 | 20 | 1 | 34 | 851 |
+| Lorule Blacksmith | Entrance_L | FieldDark21 | 8 | 2 | 1 | 20 | - |
+| Lorule Blacksmith | Exit_L | IndoorDark4 | 4 | 0 | 3 | 3 | - |
+| Lorule Castle | Entrance_L | FieldDark18 | 34 | 0 | 1 | 17 | - |
+| Lorule Castle | Exit_L | DungeonGanon1 | 1528 | 0 | 20 | 0 | - |
+| Lorule Coldfoot Fairy Cave | Entrance_L | FieldDark36 | 44 | 3 | 1 | 35 | - |
+| Lorule Coldfoot Fairy Cave | Exit_L | CaveDark11 | 6 | 0 | 5 | 10 | - |
+| Lorule Coldfoot Portal | Portal_L | FieldDark36 | 43 | 2 | 1 | 35 | 852 |
+| Lorule Fortune-Teller | Entrance_L | FieldDark17 | 82 | 3 | 1 | 16 | - |
+| Lorule Fortune-Teller | Exit_L | IndoorDark10 | 1 | 0 | 3 | 9 | - |
+| Lorule Fortune's Choice | Entrance_L | FieldDark16 | 121 | 6 | 1 | 15 | - |
+| Lorule Fortune's Choice | Exit_L | IndoorDark14 | 5 | 0 | 3 | 13 | - |
+| Lorule Milk Bar | Entrance_L | FieldDark16 | 141 | 0 | 1 | 15 | - |
+| Lorule Milk Bar | Exit_L | IndoorDark1 | 0 | 0 | 3 | 0 | - |
+| Lower Paradox Portal | Portal_L | FieldDark32 | 86 | 20 | 1 | 31 | 834 |
+| Mire Left Pillar Portal | Portal_L | FieldDark31 | 54 | 11 | 1 | 30 | 843 |
+| Mire Middle Portal | Portal_L | FieldDark31 | 56 | 13 | 1 | 30 | 844 |
+| Mire North Portal | Portal_L | FieldDark31 | 53 | 10 | 1 | 30 | 847 |
+| Mire Right Pillar Portal | Portal_L | FieldDark31 | 55 | 12 | 1 | 30 | 842 |
+| Mire SW Portal | Portal_L | FieldDark31 | 58 | 15 | 1 | 30 | 845 |
+| Misery Mire Entrance Portal | Portal_L | FieldDark37 | 32 | 3 | 1 | 36 | 841 |
+| River Portal | Portal_L | FieldDark29 | 53 | 5 | 1 | 28 | 850 |
+| Rosso's Ore Mine Portal | Portal_L | FieldDark4 | 70 | 7 | 1 | 3 | 855 |
+| Sand Rod Dungeon | Entrance_L | FieldDark37 | 57 | 4 | 1 | 36 | - |
+| Sand Rod Dungeon | Exit_L | AttractionDark3 | 6 | 0 | 23 | 2 | - |
+| SE Dark Maze Portal | Portal_L | FieldDark30 | 27 | 20 | 1 | 29 | 837 |
+| Skull Woods Cave | Entrance_L | FieldDark1 | 507 | 26 | 1 | 0 | - |
+| Skull Woods Cave | Exit_L | CaveDark8 | 6 | 0 | 5 | 7 | - |
+| Skull Woods East Door | Entrance_L | FieldDark1 | 36 | 12 | 1 | 0 | - |
+| Skull Woods East Door | Exit_L | DungeonDokuro1 | 274 | 22 | 15 | 0 | - |
+| Skull Woods Front Door | Entrance_L | FieldDark1 | 31 | 10 | 1 | 0 | - |
+| Skull Woods Front Door | Exit_L | DungeonDokuro1 | 55 | 0 | 15 | 0 | - |
+| Skull Woods House Portal | Portal_L | FieldDark16 | 92 | 13 | 1 | 15 | 839 |
+| Skull Woods Pillar Portal | Portal_L | FieldDark1 | 366 | 25 | 1 | 0 | 838 |
+| Skull Woods Prize Door | Entrance_L | FieldDark1 | 275 | 20 | 1 | 0 | - |
+| Skull Woods Prize Door | Exit_L | DungeonDokuro2 | 461 | 31 | 15 | 1 | - |
+| Skull Woods South Door | Entrance_L | FieldDark1 | 35 | 11 | 1 | 0 | - |
+| Skull Woods South Door | Exit_L | DungeonDokuro1 | 56 | 16 | 15 | 0 | - |
+| Skull Woods West Door | Entrance_L | FieldDark1 | 34 | 13 | 1 | 0 | - |
+| Skull Woods West Door | Exit_L | DungeonDokuro1 | 218 | 19 | 15 | 0 | - |
+| Southern Ruins Pillar Portal | Portal_L | FieldDark33 | 216 | 20 | 1 | 32 | 856 |
+| Swamp Cave | Entrance_L | FieldDark33 | 204 | 6 | 1 | 32 | - |
+| Swamp Cave | Exit_L | CaveDark3 | 7 | 0 | 5 | 2 | - |
+| Swamp Palace Foyer | Entrance_L | FieldDark33 | 158 | 0 | 1 | 32 | - |
+| Swamp Palace Foyer | Exit_L | CaveDark1 | 11 | 1 | 5 | 0 | - |
+| Thief Girl Cave | Entrance_L | FieldDark33 | 258 | 10 | 1 | 32 | - |
+| Thief Girl Cave | Exit_L | CaveDark15 | 7 | 0 | 5 | 14 | - |
+| Thief Girl's House | Entrance_L | FieldDark16 | 131 | 14 | 1 | 15 | - |
+| Thief Girl's House | Exit_L | IndoorDark15 | 6 | 0 | 3 | 14 | - |
+| Thieves' Hideout Left Door | Entrance_L | FieldDark16 | 54 | 5 | 1 | 15 | - |
+| Thieves' Hideout Left Door | Exit_L | DungeonHagure1 | 35 | 0 | 16 | 0 | - |
+| Thieves' Hideout Right Door | Entrance_L | FieldDark16 | 137 | 12 | 1 | 15 | - |
+| Thieves' Hideout Right Door | Exit_L | DungeonHagure1 | 1287 | 38 | 16 | 0 | - |
+| Thieves' Town Item Shop | Entrance_L | FieldDark16 | 111 | 9 | 1 | 15 | - |
+| Thieves' Town Item Shop | Exit_L | IndoorDark13 | 12 | 0 | 3 | 12 | - |
+| Thieves' Town Portal | Portal_L | FieldDark16 | 56 | 10 | 1 | 15 | 831 |
+| Turtle Rock Center | Entrance_L | FieldDark35 | 29 | 6 | 1 | 34 | - |
+| Turtle Rock Center | Exit_L | DungeonKame1 | 43 | 0 | 19 | 0 | - |
+| Turtle Rock Left | Entrance_L | FieldDark35 | 121 | 8 | 1 | 34 | - |
+| Turtle Rock Left | Exit_L | DungeonKame1 | 121 | 24 | 19 | 0 | - |
+| Turtle Rock Right | Entrance_L | FieldDark35 | 122 | 7 | 1 | 34 | - |
+| Turtle Rock Right | Exit_L | DungeonKame1 | 123 | 25 | 19 | 0 | - |
+| Upper Paradox Portal | Portal_L | FieldDark32 | 93 | 21 | 1 | 31 | 833 |
+| Vacant House Back | Rear_Entrance_L | FieldDark27 | 85 | 7 | 1 | 26 | - |
+| Vacant House Back | Rear_Exit_L | IndoorDark11 | 33 | 1 | 3 | 10 | - |
+| Vacant House Front | Entrance_L | FieldDark27 | 16 | 0 | 1 | 26 | - |
+| Vacant House Front | Exit_L | IndoorDark11 | 27 | 0 | 3 | 10 | - |
+| Vacant House Portal | Portal_L | FieldDark27 | 57 | 20 | 1 | 26 | 832 |
+| Veteran Thief's House | Entrance_L | FieldDark16 | 130 | 7 | 1 | 15 | - |
+| Veteran Thief's House | Exit_L | IndoorDark16 | 5 | 0 | 3 | 15 | - |
+| Waterfall Portal | Portal_L | FieldDark13 | 60 | 4 | 1 | 12 | 835 |
+| West DM Big Fairy Cave | Entrance_L | FieldDark3 | 118 | 0 | 1 | 2 | - |
+| West DM Big Fairy Cave | Exit_L | CaveDark7 | 6 | 0 | 5 | 6 | - |
+| West DM Portal | Portal_L | FieldDark3 | 45 | 3 | 1 | 2 | 848 |
+| Zaganaga Portal | Portal_L | FieldDark31 | 13 | 2 | 1 | 30 | 846 |
 
-| Destination | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | Scene | UNQ |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Outside Vacant House | 20 | 5 | 1 | 0 | 4 | 4 | 802 | 832 | 0 | 0 | 1 | 26 | 0 | 0.0 | FieldDark 27 | 57 |
-| Southern Ruins Pillar | 20 | 5 | 7 | 0 | 4 | 4 | 826 | 856 | 0 | 0 | 1 | 32 | 0 | 0.0 | FieldDark 33 | 216 |
-| Misery Mire Entrance | 3 | 5 | 1 | 0 | 4 | 4 | 811 | 841 | 0 | 0 | 1 | 36 | 0 | 0.0 | FieldDark 37 | 32 |
-| Haunted Grove Lower Portal | 20 | 5 | 11 | 0 | 4 | 4 | 804 | 834 | 0 | 0 | 1 | 31 | 0 | 0.0 | FieldDark 32 | 86 |
-| Haunted Grove Upper Portal | 21 | 5 | 11 | 0 | 4 | 4 | 803 | 833 | 0 | 0 | 1 | 31 | 0 | 0.0 | FieldDark 32 | 93 |
-| Lake Lolia South West Portal | 20 | 5 | 1 | 0 | 4 | 4 | 821 | 851 | 0 | 0 | 1 | 34 | 0 | 0.0 | FieldDark 35 | 30 |
-| Turtle Rock North River | 5 | 5 | 1 | 0 | 4 | 4 | 820 | 850 | 0 | 0 | 1 | 28 | 0 | 0.0 | FieldDark 29 | 53 |
-| Skull Woods Back of House | 13 | 5 | 7 | 0 | 4 | 4 | 809 | 839 | 0 | 0 | 1 | 15 | 0 | 0.0 | FieldDark 16 | 92 |
-| Thieves' Town | 10 | 5 | 5 | 0 | 4 | 4 | 801 | 831 | 0 | 0 | 1 | 15 | 0 | 0.0 | FieldDark 16 | 56 |
-| Inside Graveyard Sanctuary | 3 | 5 | 9 | 0 | 4 | 4 | 823 | 853 | 0 | 0 | 5 | 4 | 0 | 0.0 | CaveDark 5 | 8 |
-| Lorule Graveyard Ledge | 20 | 5 | 1 | 0 | 4 | 4 | 824 | 854 | 0 | 0 | 1 | 11 | 0 | 0.0 | FieldDark 12 | 20 |
-| Skull Woods Pillar | 25 | 5 | 5 | 0 | 4 | 4 | 808 | 838 | 0 | 0 | 1 | 0 | 0 | 0.0 | FieldDark 1 | 366 |
-| Skull Woods Cucco Shack | 3 | 5 | 5 | 0 | 4 | 4 | 810 | 840 | 0 | 0 | 1 | 1 | 0 | 0.0 | FieldDark 2 | 135 |
-| Behind Waterfall | 4 | 5 | 1 | 0 | 4 | 4 | 805 | 835 | 0 | 0 | 1 | 12 | 0 | 0.0 | FieldDark 13 | 60 |
-| Near Hyrule Hotfoot | 2 | 5 | 1 | 0 | 4 | 4 | 822 | 852 | 0 | 0 | 1 | 35 | 0 | 0.0 | FieldDark 36 | 43 |
-| Dark Ruins South | 20 | 5 | 1 | 1 | 4 | 4 | 807 | 837 | 0 | 0 | 1 | 29 | 0 | 0.0 | FieldDark 30 | 27 |
-| Dark Ruins Pillar | 4 | 5 | 7 | 0 | 4 | 4 | 806 | 836 | 0 | 0 | 1 | 21 | 0 | 0.0 | FieldDark 22 | 26 |
-| South of Ku's Domain | 0 | 5 | 3 | 0 | 4 | 4 | 827 | 857 | 0 | 0 | 1 | 14 | 0 | 0.0 | FieldDark 15 | 110 |
-| Death Mountain 1st Portal | 3 | 5 | 1 | 0 | 4 | 4 | 818 | 848 | 0 | 0 | 1 | 2 | 0 | 0.0 | FieldDark 3 | 45 |
-| Rosso's Ore Mine | 7 | 5 | 5 | 0 | 4 | 4 | 825 | 855 | 0 | 0 | 1 | 3 | 0 | 0.0 | FieldDark 4 | 70 |
-| Death Mountain Island Portal | 3 | 5 | 1 | 0 | 4 | 4 | 819 | 849 | 0 | 0 | 1 | 3 | 0 | 0.0 | FieldDark 4 | 29 |
-| Misery Mire ?? Portal | 2 | 5 | 1 | 0 | 4 | 4 | 816 | 846 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 13 |
-| Misery Mire ?? Portal | 10 | 5 | 1 | 0 | 4 | 4 | 817 | 847 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 53 |
-| Misery Mire ?? Portal | 11 | 5 | 9 | 0 | 4 | 4 | 813 | 843 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 54 |
-| Misery Mire ?? Portal | 12 | 5 | 9 | 0 | 4 | 4 | 812 | 842 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 55 |
-| Misery Mire ?? Portal | 13 | 5 | 1 | 0 | 4 | 4 | 814 | 844 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 56 |
-| Misery Mire ?? Portal | 15 | 5 | 1 | 0 | 4 | 4 | 815 | 845 | 0 | 0 | 1 | 30 | 0 | 0.0 | FieldDark 31 | 58 |
-| Inside Lorule Castle | 1 | 5 | 9 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 4 | 0 | 0.0 | IndoorDark 5 | 14 |
