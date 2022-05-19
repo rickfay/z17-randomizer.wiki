@@ -920,31 +920,31 @@
 | 917 |  |
 | 918 |  |
 | 919 |  |
-| 920 | Activate Link's House Weather Vane |
-| 921 |  |
-| 922 |  |
-| 923 |  |
-| 924 |  |
-| 925 |  |
-| 926 |  |
-| 927 |  |
-| 928 |  |
+| 920 | Your House Weather Vane |
+| 921 | Kakariko Village Weather Vane |
+| 922 | Eastern Palace Weather Vane |
+| 923 | House of Gales Weather Vane |
+| 924 | Tower of Hera Weather Vane |
+| 925 | Witch's House Weather Vane |
+| 926 | Death Mountain (Hyrule) Weather Vane |
+| 927 | Desert Palace Weather Vane |
+| 928 | Sanctuary Weather Vane |
 | 929 |  |
 | 930 |  |
 | 931 |  |
-| 932 |  |
-| 933 |  |
-| 934 |  |
-| 935 |  |
-| 936 |  |
-| 937 |  |
-| 938 |  |
-| 939 |  |
-| 940 | Activate Vacant House Weather Vane |
-| 941 |  |
-| 942 |  |
-| 943 |  |
-| 944 |  |
+| 932 | Skull Woods Weather Vane |
+| 933 | Treacherous Tower Weather Vane |
+| 934 | Ice Ruins Weather Vane |
+| 935 | Lorule Castle Weather Vane |
+| 936 | Graveyard Weather Vane |
+| 937 | Thieves' Town Weather Vane |
+| 938 | Dark Palace Weather Vane |
+| 939 | Blacksmith Weather Vane |
+| 940 | Vacant House Weather Vane |
+| 941 | Misery Mire Weather Vane |
+| 942 | Swamp Palace Weather Vane |
+| 943 | Turtle Rock Weather Vane |
+| 944 | Death Mountain (Lorule) Weather Vane |
 | 945 |  |
 | 946 |  |
 | 947 |  |
