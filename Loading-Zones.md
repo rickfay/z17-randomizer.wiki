@@ -294,7 +294,7 @@ Examples:
 | Big Bomb Flower Shop | Exit_L | IndoorDark3 | 32 | 1 | 3 | 2 | - |
 | Boots Dungeon | Hole_Entrance_L | FieldDark26 | 43 | 4 | 1 | 25 | - |
 | Boots Dungeon | Warp_Exit_L | AttractionDark1 | 25 | 0 | 23 | 0 | - |
-| Church Cave | Entrance_L | FieldLight11 | 11 | 3 | 1 | 10 | - |
+| Church Cave | Entrance_L | FieldDark11 | 11 | 3 | 1 | 10 | - |
 | Church Cave | Exit_L | CaveDark5 | 4 | 0 | 5 | 4 | - |
 | Dark Cucco Shack Portal | Portal_L | FieldDark2 | 135 | 3 | 1 | 1 | 840 |
 | Dark Maze Big Fairy Cave | Entrance_L | FieldDark30 | 38 | 2 | 1 | 29 | - |
