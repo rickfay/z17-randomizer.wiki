@@ -31,9 +31,7 @@ Unclear, seems to usually be 1 except for Portals.
 
 ### Arg 3
 
-This is mostly set to 0, with two exceptions:
-* The Inside Hyrule Castle portal uses a value of 10, which causes that portal to use the longer animation for the first time you enter Lorule.
-* The portal south of Eastern Ruins uses a value of 1, but the reason is unclear.
+Unclear, this is mostly set to 0 with a few exceptions.
 
 
 ### Args 6 + 7
