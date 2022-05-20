@@ -1,7 +1,12 @@
-| ID | 0x08 | 8 |
-| --- | --- | --- |
+| ID (Dec) | ID (Hex) | Name | Description |
+| --- | --- | --- | --- |
+| 8 | 0x08 | AreaChangeScene | Standard Loading Zone |
+| 208 | 0xD0 | AreaWarpTile | Warp Tile |
+| 469 | 0x1D5 | MojWarpSages | Chamber of Sages Warp |
 
-This object changes the game scene when Link comes in contact with it. Multiple types of scene transition are controlled by this object, including bridging adjacent areas on the overworld, load new areas e.g. by entering a cave/house, or entering portals while merged to transition between Hyrule and Lorule.
+
+
+Loading Zone objects change the game scene when Link touches them. Multiple types of scene transitions are controlled by these objects, including bridging adjacent areas on the overworld, load new areas e.g. by entering a cave/house, or entering portals while merged to transition between Hyrule and Lorule. They all use the 0, 10, and 11 arguments to determine their destination coordinates.
 
 # Arguments
 
