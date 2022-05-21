@@ -125,7 +125,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | CaveLight11 | Lake Hylia Dark Cave |
 | CaveLight12 | Big Fairy Cave at Eastern Ruins Entrance |
 | CaveLight13 | Waterfall Cave |
-| CaveLight14 | 9 Rupee Cave (Unused) |
+| CaveLight14 | * |
 | CaveLight15 | Mother Maiamai Cave |
 | CaveLight16 | Blacksmith Cave |
 | CaveLight17 | Lost Woods Rumor Guy Cave |
@@ -133,8 +133,8 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | CaveLight19 | Moldorm Cave |
 | CaveLight20 | Portal to Misery Mire Area Big Fairy Cave |
 | CaveLight21 | Fortune-Teller Fairy Cave |
-| CaveLight22 | 9 Rupee Cave (Unused) |
-| CaveLight23 | 9 Rupee Cave (Unused) |
+| CaveLight22 | * |
+| CaveLight23 | * |
 | CaveLight24 | East Death Mountain Big Fairy Cave |
 | CaveLight25 | Fire Cave |
 | CaveLight26 | Southern Ruins Fairy Cave |
