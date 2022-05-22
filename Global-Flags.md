@@ -235,7 +235,7 @@
 | 232 | Enables Ravio giving the player the Bow for free |
 | 233 | Fully opens Ravio's Shop |
 | 234 |  |
-| 235 | Suppresses Ravio's Signs, his "Huh, not interested? text, and also the free Bow trigger" |
+| 235 | Hide Ravio's Signs<br />Suppress "Huh, not interested?" text<br />Suppress Bow Slot gift trigger |
 | 236 | Enables the Stamina Bar |
 | 237 |  |
 | 238 |  |
@@ -420,7 +420,7 @@
 | 417 |  |
 | 418 |  |
 | 419 |  |
-| 420 |  |
+| 420 | Causes Loading Zone to Ganon Revival cutscene to appear in Hilda's Study |
 | 421 |  |
 | 422 |  |
 | 423 |  |
@@ -510,7 +510,7 @@
 | 507 |  |
 | 508 |  |
 | 509 |  |
-| 510 | Opens Portals, Activates Hyrule Castle Midway, Keeps Yuga 1 Boss Entrance Open |
+| 510 | Opens Hyrule Portals<br />Activates Hyrule Castle Midway<br />Keeps Yuga 2 Boss Entrance Open<br />Removes Ganon Revival Loading Zone in Hilda's Study |
 | 511 |  |
 | 512 |  |
 | 513 |  |
