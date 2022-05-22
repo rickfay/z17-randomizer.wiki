@@ -251,7 +251,7 @@
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
 | 250 |  |
-| 251 |  |
+| 251 | Eastern Palace Completed |
 | 252 |  |
 | 253 |  |
 | 254 |  |
