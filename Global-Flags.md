@@ -250,8 +250,8 @@
 | 247 |  |
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
-| 250 |  |
-| 251 | Eastern Palace Completed |
+| 250 | Yuga 1 Defeated<br />Rosso's pet rocks appear |
+| 251 | Eastern Palace Completed<br />Pendant of Courage cutscene trigger appears outside Eastern Palace<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
 | 252 |  |
 | 253 |  |
 | 254 |  |
