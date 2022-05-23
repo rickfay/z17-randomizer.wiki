@@ -308,7 +308,7 @@ Note: This dungeon is very out of order.
 | --- | --- |
 | DungeonGanon1 | 1F - 5F |
 | IndoorDark5 | Hilda's Study |
-| DungeonBoss1 | 1F (Throne Room) |
+| DungeonBoss1 | Throne Room |
 
 # Treasure Dungeons
 
