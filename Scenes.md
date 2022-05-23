@@ -249,6 +249,7 @@ Note: This dungeon is very out of order.
 | DungeonCastle3 | 6F |
 | DungeonCastle5 | 7F |
 | DungeonCastle6 | 8F |
+| IndoorLight7 | Zelda's Study |
 
 ## Dark Palace
 
@@ -305,8 +306,9 @@ Note: This dungeon is very out of order.
 
 | Name | Floor |
 | --- | --- |
-| DungeonBoss1 | 1F (Throne Room) |
 | DungeonGanon1 | 1F - 5F |
+| IndoorDark5 | Hilda's Study |
+| DungeonBoss1 | 1F (Throne Room) |
 
 # Treasure Dungeons
 
