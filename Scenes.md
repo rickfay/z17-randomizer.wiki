@@ -427,10 +427,10 @@ Note: This dungeon is very out of order.
 | Demo4 | Yuga revives Ganon Cutscene |
 | Demo5 | Lorule Sacred Realm Story Cutscene |
 | Demo6 | Begin Final Boss Cutscene |
-| Demo7 | Yuganon Betrays Hilda (shock) |
-| Demo8 | Ravio confronts Hilda |
-| Demo9 | Lorule Sacred Realm Ending Cutscene |
-| Demo10 | Credits |
+| Demo7 | Yuganon Betrays Hilda Cutscene (shock) |
+| Demo8 | After Final Boss |
+| Demo9 | Ending Cutscene |
+| Demo10 | Title Screen Slideshow |
 
 # StreetPass
 
