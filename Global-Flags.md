@@ -730,7 +730,7 @@
 | 727 |  |
 | 728 |  |
 | 729 |  |
-| 730 |  |
+| 730 | Credits - Show/Hide actors for display in the credits sequence |
 | 731 |  |
 | 732 |  |
 | 733 |  |
