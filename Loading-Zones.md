@@ -409,3 +409,24 @@ Examples:
 | West DM Portal | Portal_L | FieldDark3 | 45 | 3 | 1 | 2 | 848 |
 | Zaganaga Portal | Portal_L | FieldDark31 | 13 | 2 | 1 | 30 | 846 |
 
+
+## Cutscenes
+
+| Destination | 0 | 10 | 11 |
+| --- | --- | --- | --- |
+| Intro Cutscene | 0 | 8 | 0 |
+| Sanctuary Cutscene | 0 | 8 | 1 |
+| Eastern Palace Cutscene | 0 | 8 | 2 |
+| Yuga Revives Ganon Cutscene | 0 | 8 | 3 |
+| Lorule Sacred Realm Story Cutscene | 0 | 8 | 4 |
+| Begin Final Boss Cutscene | 0 | 8 | 5 |
+| Yuganon Betrays Hilda Cutscene (shock) | 0 | 8 | 6 |
+| After Final Boss Cutscene | 0 | 8 | 7 |
+| Ending Cutscene | 0 | 8 | 8 |
+| Title Screen Slideshow | 0 | 8 | 9 |
+
+## Other
+
+| Destination | 0 | 10 | 11 |
+| --- | --- | --- | --- |
+| Sacred Realm | 0 | 0 | 42 |
