@@ -1,6 +1,7 @@
 | ID (Dec) | ID (Hex) | Name | Description |
 | --- | --- | --- | --- |
 | 8 | 0x08 | AreaChangeScene | Standard Loading Zone |
+| 19 | 0x13 | AreaWarpHole | Dungeon Midway |
 | 208 | 0xD0 | AreaWarpTile | Warp Tile |
 | 469 | 0x1D5 | MojWarpSages | Chamber of Sages Warp |
 
