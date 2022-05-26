@@ -474,7 +474,7 @@
 | 471 | 0x1D7 | TagSoundPlayer ||
 | 472 | 0x1D8 | MojSwitchTileGanonOctagon ||
 | 473 | 0x1D9 | AreaEventTalkEpilogue ||
-| 474 | 0x1DA | MojWallBreakHouseDark ||
+| 474 | 0x1DA | MojWallBreakHouseDark | Vacant House Breakable Wall |
 | 475 | 0x1DB | TagRupeeAppear ||
 | 476 | 0x1DC | TagSageRoomCameraMgr ||
 | 477 | 0x1DD | MojBoardHook ||
@@ -555,7 +555,7 @@
 | 552 | 0x228 | NpcThiefGirlMask ||
 | 553 | 0x229 | ObjBowOfLight ||
 | 554 | 0x22A | TagSwitchTimer ||
-| 555 | 0x22B | MojDiary ||
+| 555 | 0x22B | MojDiary | Ravio's Diary |
 | 556 | 0x22C | TagDisableWallIn ||
 | 557 | 0x22D | TagEnvEffect ||
 | 558 | 0x22E | AreaEventTalkCollectSandRod ||
