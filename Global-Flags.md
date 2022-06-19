@@ -246,7 +246,7 @@
 | 243 |  |
 | 244 |  |
 | 245 |  |
-| 246 |  |
+| 246 | Skips Irene Triggers, opens Hyrule Hotfoot |
 | 247 |  |
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
