@@ -913,7 +913,7 @@
 | 910 |  |
 | 911 |  |
 | 912 |  |
-| 913 |  |
+| 913 | Set when Pouch is collected from Tree Stump<br />Spawns soldiers in FieldLight25 and FieldLight32 |
 | 914 |  |
 | 915 |  |
 | 916 |  |
