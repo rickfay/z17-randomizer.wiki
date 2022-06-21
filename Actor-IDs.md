@@ -209,7 +209,7 @@
 | 206 | 0xCE | EnemyTarosBlue ||
 | 207 | 0xCF | EnemyTarosRed ||
 | 208 | 0xD0 | AreaWarpTile | Warp Tile |
-| 209 | 0xD1 | MojMokuzou ||
+| 209 | 0xD1 | MojMokuzou | Wooden Hookshot Pillar |
 | 210 | 0xD2 | EnemyCoppi ||
 | 211 | 0xD3 | EnemyHipLoop ||
 | 212 | 0xD4 | EnemyKodongo ||
