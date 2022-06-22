@@ -996,7 +996,7 @@
 | 993 |  |
 | 994 |  |
 | 995 |  |
-| 996 |  |
+| 996 | Set when the Maiamai under the rock on Woman's House is collected. |
 | 997 |  |
 | 998 |  |
 | 999 |  |
