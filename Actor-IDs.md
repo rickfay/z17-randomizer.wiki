@@ -169,7 +169,7 @@
 | 166 | 0xA6 | MassRupee ||
 | 167 | 0xA7 | EnemySoldierGreat ||
 | 168 | 0xA8 | EnemyShooterGreat ||
-| 169 | 0xA9 | EnemyPeace ||
+| 169 | 0xA9 | EnemyPeace | Crabs |
 | 170 | 0xAA | MojFloorBreakHera ||
 | 171 | 0xAB | MassPillarUp ||
 | 172 | 0xAC | ObjGtEvSwordB ||
