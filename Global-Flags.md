@@ -323,7 +323,7 @@
 | 320 | Shady Guy Trigger, places him and the Smooth Gem in Kakariko |
 | 321 | Skip Zora's Domain cutscene |
 | 322 | Skip Zora's Domain cutscene |
-| 323 | Street-Merchant's right item purchased (Smooth Gem in vanilla) |
+| 323 | Street-Merchant's right item purchased (Smooth Gem in vanilla)<br />Enables trigger to give Oren the Smooth Gem |
 | 324 | Smooth Gem given to Oren |
 | 325 |  |
 | 326 |  |
