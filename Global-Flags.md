@@ -916,8 +916,8 @@
 | 913 | Set when Pouch is collected from Tree Stump<br />Spawns soldiers in FieldLight25 and FieldLight32 |
 | 914 |  |
 | 915 |  |
-| 916 |  |
-| 917 |  |
+| 916 | Letter in a Bottle obtained |
+| 917 | Premium Milk obtained |
 | 918 |  |
 | 919 |  |
 | 920 | Your House Weather Vane |
