@@ -360,7 +360,7 @@
 | 357 |  |
 | 358 |  |
 | 359 |  |
-| 360 |  |
+| 360 | Removes the 3 Pegs in front of Tower of Hera.<br />Set upon entering Tower of Hera. |
 | 361 |  |
 | 362 |  |
 | 363 |  |
