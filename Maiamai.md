@@ -119,7 +119,7 @@ Type names are unofficial.
 | Dark Maze | FieldDark20 | 207 | 26 | 0 |
 | Blacksmith | FieldDark21 | 24 | 27 | 0 |
 | Dark Ruins Rocks | FieldDark22 | 25 | 28 | 1 |
-| Rupee Rush | FieldDark39 | 538 | 29 | 0 |
+| Rupee Rush | FieldDark39 | 568 | 29 | 0 |
 | Big Bomb Flower | FieldDark24 | 88 | 30 | 6 |
 | Octoball Derby | FieldDark25 | 17 | 31 | 3 |
 | Pegasus Boots Dungeon | FieldDark26 | 42 | 32 | 8 |
