@@ -670,7 +670,7 @@
 | 667 |  |
 | 668 |  |
 | 669 |  |
-| 670 |  |
+| 670 | Causes Hilda ACT7 trigger to appear in front of Lorule Castle |
 | 671 |  |
 | 672 |  |
 | 673 |  |
