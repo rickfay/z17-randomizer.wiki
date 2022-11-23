@@ -250,8 +250,8 @@
 | 247 |  |
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
-| 250 | Yuga 1 Defeated<br />Rosso's pet rocks appear |
-| 251 | Eastern Palace Completed<br />Pendant of Courage cutscene trigger appears outside Eastern Palace<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
+| 250 | Yuga 1 Defeated<br />Activates Post-EP FieldLight20 cutscene<br />Rosso's pet rocks appear |
+| 251 | Set during Post-EP Cutscene in FieldLight20<br />Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
 | 252 |  |
 | 253 |  |
 | 254 |  |
@@ -310,7 +310,7 @@
 | 307 |  |
 | 308 |  |
 | 309 |  |
-| 310 |  |
+| 310 | Post-EP FieldLight18 cutscene completed |
 | 311 |  |
 | 312 |  |
 | 313 |  |
@@ -340,9 +340,9 @@
 | 337 |  |
 | 338 |  |
 | 339 |  |
-| 340 |  |
+| 340 | Margomill Defeated |
 | 341 |  |
-| 342 |  |
+| 342 | Pendant of Wisdom picked up (does not add to inventory) |
 | 343 |  |
 | 344 |  |
 | 345 |  |
@@ -370,9 +370,9 @@
 | 367 |  |
 | 368 |  |
 | 369 |  |
-| 370 |  |
+| 370 | Moldorm Defeated |
 | 371 |  |
-| 372 |  |
+| 372 | Pendant of Power picked up (does not add to inventory) |
 | 373 |  |
 | 374 |  |
 | 375 |  |
