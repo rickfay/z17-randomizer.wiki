@@ -536,8 +536,8 @@
 | 533 |  |
 | 534 |  |
 | 535 |  |
-| 536 |  |
-| 537 | Gulley Portrait |
+| 536 | Chamber of Sages Start - Gulley |
+| 537 | Chamber of Sages End - Gulley<br />Gulley Portrait obtained |
 | 538 |  |
 | 539 |  |
 | 540 |  |
@@ -556,8 +556,8 @@
 | 553 |  |
 | 554 |  |
 | 555 |  |
-| 556 | Oren Portrait |
-| 557 |  |
+| 556 | Chamber of Sages Start - Oren<br />Oren Portrait obtained |
+| 557 | Chamber of Sages End - Oren |
 | 558 |  |
 | 559 |  |
 | 560 | Skip Hilda Text - ? |
@@ -576,8 +576,8 @@
 | 573 |  |
 | 574 |  |
 | 575 |  |
-| 576 | Seres Portrait |
-| 577 |  |
+| 576 | Chamber of Sages Start - Seres<br />Seres Portrait obtained |
+| 577 | Chamber of Sages End - Seres |
 | 578 |  |
 | 579 |  |
 | 580 |  |
@@ -596,8 +596,8 @@
 | 593 |  |
 | 594 |  |
 | 595 |  |
-| 596 | Osfala Portrait |
-| 597 |  |
+| 596 | Chamber of Sages Start - Osfala<br />Osfala Portrait obtained |
+| 597 | Chamber of Sages End - Osfala<br /> |
 | 598 |  |
 | 599 | Skip Sand Rod return cutscene |
 | 600 | Skip Hilda Text - ? |
@@ -616,8 +616,8 @@
 | 613 |  |
 | 614 |  |
 | 615 |  |
-| 616 |  |
-| 617 | Rosso Portrait |
+| 616 | Chamber of Sages Start - Rosso<br /> |
+| 617 | Chamber of Sages End - Rosso<br />Rosso Portrait obtained |
 | 618 |  |
 | 619 |  |
 | 620 | Skip Hilda Text - ? |
@@ -636,8 +636,8 @@
 | 633 |  |
 | 634 |  |
 | 635 |  |
-| 636 | Irene Portrait |
-| 637 |  |
+| 636 | Chamber of Sages Start - Irene<br />Irene Portrait obtained |
+| 637 | Chamber of Sages End - Irene<br /> |
 | 638 |  |
 | 639 |  |
 | 640 | Skip Hilda Text - ? |
@@ -656,8 +656,8 @@
 | 653 |  |
 | 654 |  |
 | 655 |  |
-| 656 |  |
-| 657 | Impa Portrait |
+| 656 | Chamber of Sages Start - Impa<br /> |
+| 657 | Chamber of Sages End - Impa<br />Impa Portrait obtained |
 | 658 |  |
 | 659 |  |
 | 660 |  |
