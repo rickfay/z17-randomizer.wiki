@@ -173,7 +173,7 @@
 | 170 | 0xAA | MojFloorBreakHera ||
 | 171 | 0xAB | MassPillarUp ||
 | 172 | 0xAC | ObjGtEvSwordB ||
-| 173 | 0xAD | ObjPendant ||
+| 173 | 0xAD | ObjPendant | Pendants |
 | 174 | 0xAE | MojBarrier ||
 | 175 | 0xAF | EnemyForestPoe ||
 | 176 | 0xB0 | TagCameraOffset ||
@@ -405,7 +405,7 @@
 | 402 | 0x192 | EnemyUraTail ||
 | 403 | 0x193 | MojSwitchTongue ||
 | 404 | 0x194 | MojDoorHyruleSmall ||
-| 405 | 0x195 | EnemyDeguRock ||
+| 405 | 0x195 | EnemyDeguRock | Grinexx |
 | 406 | 0x196 | EnemyBigIceGimos ||
 | 407 | 0x197 | EnemyFireGimos ||
 | 408 | 0x198 | MojQuicksandF3W ||
