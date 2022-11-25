@@ -213,7 +213,7 @@
 | 210 | 0xD2 | EnemyCoppi ||
 | 211 | 0xD3 | EnemyHipLoop ||
 | 212 | 0xD4 | EnemyKodongo ||
-| 213 | 0xD5 | EnemyJewelRock ||
+| 213 | 0xD5 | EnemyJewelRock | Gemesaur |
 | 214 | 0xD6 | MojWaterExit ||
 | 215 | 0xD7 | MojWindowSunlight ||
 | 216 | 0xD8 | MojSunlight ||
