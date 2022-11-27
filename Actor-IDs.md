@@ -136,7 +136,7 @@
 | 133 | 0x85 | NpcShopManRental ||
 | 134 | 0x86 | EnemyMedium ||
 | 135 | 0x87 | MojPushPullStatue ||
-| 136 | 0x88 | EnemyTogegoma ||
+| 136 | 0x88 | EnemyTogegoma | Margomill |
 | 137 | 0x89 | MojEyeStand ||
 | 138 | 0x8A | MojGuruGuruBar ||
 | 139 | 0x8B | NpcZelda ||
