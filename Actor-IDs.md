@@ -454,7 +454,7 @@
 | 451 | 0x1C3 | MapVRSky ||
 | 452 | 0x1C4 | ObjPouch ||
 | 453 | 0x1C5 | NpcGameOctorok ||
-| 454 | 0x1C6 | NpcFairyBigRupee ||
+| 454 | 0x1C6 | NpcFairyBigRupee | Great Rupee Fairy |
 | 455 | 0x1C7 | TagEventTalk ||
 | 456 | 0x1C8 | TagCaveBombEntrance ||
 | 457 | 0x1C9 | MassFloorBg ||
