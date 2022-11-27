@@ -531,7 +531,7 @@
 | 528 | 0x210 | NpcBardUra ||
 | 529 | 0x211 | NpcBardFluteUra ||
 | 530 | 0x212 | AreaThunder ||
-| 531 | 0x213 | ObjJewelMask ||
+| 531 | 0x213 | ObjJewelMask | Gemesaur Mask in front of Gulley Portrait |
 | 532 | 0x214 | TagItemEvent ||
 | 533 | 0x215 | MojWallBreakO33A ||
 | 534 | 0x216 | MojWallBreakO33B ||
