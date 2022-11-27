@@ -69,7 +69,7 @@
 | 67 | 0x43 | NpcMobman ||
 | 68 | 0x44 | NpcGameTower ||
 | 69 | 0x45 | MassRock | Small Rock |
-| 70 | 0x46 | EnemyDegTail ||
+| 70 | 0x46 | EnemyDegTail | Moldorm |
 | 71 | 0x47 | NpcShadowLink ||
 | 72 | 0x48 | EnemyShadowLink ||
 | 73 | 0x49 | EnemySoldierGreen ||
