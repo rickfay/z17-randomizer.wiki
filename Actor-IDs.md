@@ -307,7 +307,7 @@
 | 304 | 0x130 | MojDoorWallHideWater ||
 | 305 | 0x131 | MojCaveZoraSpring ||
 | 306 | 0x132 | MojDoorWallHideDokuro ||
-| 307 | 0x133 | EnemySandBoss ||
+| 307 | 0x133 | EnemySandBoss | Zaganaga |
 | 308 | 0x134 | [ObjKinSta](https://github.com/rickfay/z17-randomizer/wiki/Maiamai) | Maiamai |
 | 309 | 0x135 | MojBoardFall ||
 | 310 | 0x136 | NpcMiddleLadyUra ||
