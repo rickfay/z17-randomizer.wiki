@@ -156,7 +156,7 @@
 | 153 | 0x99 | NpcSahasrahla ||
 | 154 | 0x9A | NpcSahasGirl ||
 | 155 | 0x9B | NpcWoodcutter ||
-| 156 | 0x9C | NpcWoodGirl ||
+| 156 | 0x9C | NpcWoodGirl | Gulley in Haunted Grove |
 | 157 | 0x9D | NpcShopManMagic ||
 | 158 | 0x9E | NpcShopManStallkeeper ||
 | 159 | 0x9F | NpcZoraQueenBig ||
@@ -452,7 +452,7 @@
 | 449 | 0x1C1 | NpcShopManItemLake ||
 | 450 | 0x1C2 | MojWallBreakO37 ||
 | 451 | 0x1C3 | MapVRSky ||
-| 452 | 0x1C4 | ObjPouch ||
+| 452 | 0x1C4 | ObjPouch | Pouch |
 | 453 | 0x1C5 | NpcGameOctorok ||
 | 454 | 0x1C6 | NpcFairyBigRupee | Great Rupee Fairy |
 | 455 | 0x1C7 | TagEventTalk ||
