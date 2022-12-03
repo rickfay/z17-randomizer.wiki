@@ -172,7 +172,7 @@
 | 169 | 0xA9 | EnemyPeace | Crabs |
 | 170 | 0xAA | MojFloorBreakHera ||
 | 171 | 0xAB | MassPillarUp ||
-| 172 | 0xAC | ObjGtEvSwordB ||
+| 172 | 0xAC | ObjGtEvSwordB | Master Sword Pedestal |
 | 173 | 0xAD | ObjPendant | Pendants |
 | 174 | 0xAE | MojBarrier ||
 | 175 | 0xAF | EnemyForestPoe ||
