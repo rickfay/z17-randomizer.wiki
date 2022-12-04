@@ -1018,3 +1018,5 @@
 | 1015 |  |
 | 1016 |  |
 | 1017 |  |
+
+1017 is the highest value Flag the game will recognize by default.
