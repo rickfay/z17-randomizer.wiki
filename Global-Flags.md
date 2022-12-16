@@ -897,7 +897,7 @@
 | 894 |  |
 | 895 |  |
 | 896 |  |
-| 897 |  |
+| 897 | Unlocks Big Cucco |
 | 898 |  |
 | 899 | Enable Quick Equip |
 | 900 |  |
