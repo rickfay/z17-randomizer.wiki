@@ -294,7 +294,7 @@
 | 291 | 0x123 | ObjMedusa ||
 | 292 | 0x124 | EnemyChasupa ||
 | 293 | 0x125 | EnemyGueldMan ||
-| 294 | 0x126 | NpcShopManKinSta ||
+| 294 | 0x126 | NpcShopManKinSta | Mother Maiamai |
 | 295 | 0x127 | NpcZoraQueenSmall ||
 | 296 | 0x128 | ObjEventStoneBeauty ||
 | 297 | 0x129 | NpcGhostGanon ||
@@ -512,7 +512,7 @@
 | 509 | 0x1FD | NpcTreasureHunterLight ||
 | 510 | 0x1FE | NpcTreasureHunterDark ||
 | 511 | 0x1FF | NpcTreasureHunterGrave ||
-| 512 | 0x200 | NpcKinSta ||
+| 512 | 0x200 | NpcKinSta | 73rd Maiamai (appears after all 100 turned in) |
 | 513 | 0x201 | NpcShopManMagicUra ||
 | 514 | 0x202 | TagSwitchPause ||
 | 515 | 0x203 | NpcDungeonGoal ||
