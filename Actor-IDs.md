@@ -512,7 +512,7 @@
 | 509 | 0x1FD | NpcTreasureHunterLight ||
 | 510 | 0x1FE | NpcTreasureHunterDark ||
 | 511 | 0x1FF | NpcTreasureHunterGrave ||
-| 512 | 0x200 | NpcKinSta | 73rd Maiamai (appears after all 100 turned in) |
+| 512 | 0x200 | NpcKinSta | 72nd Maiamai (appears after all 100 turned in) |
 | 513 | 0x201 | NpcShopManMagicUra ||
 | 514 | 0x202 | TagSwitchPause ||
 | 515 | 0x203 | NpcDungeonGoal ||
