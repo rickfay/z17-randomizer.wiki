@@ -345,7 +345,7 @@
 | 342 | 0x156 | ObjPictureZelda ||
 | 343 | 0x157 | NpcMountaineer ||
 | 344 | 0x158 | NpcDwarf ||
-| 345 | 0x159 | ObjGtEvSwordA ||
+| 345 | 0x159 | ObjGtEvSwordA | Package Sword |
 | 346 | 0x15A | ObjPictureSahasPupil ||
 | 347 | 0x15B | MojCandleFloor ||
 | 348 | 0x15C | MojCandleWall ||
