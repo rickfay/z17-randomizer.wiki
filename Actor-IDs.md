@@ -13,9 +13,9 @@
 | 11 | 0xB | ObjEyeBall ||
 | 12 | 0xC | EnemyKnuckleMaster ||
 | 13 | 0xD | EnemyIronBall ||
-| 14 | 0xE | AreaSwitchCube ||
-| 15 | 0xF | AreaSwitchSphere ||
-| 16 | 0x10 | AreaSwitchCylinder ||
+| 14 | 0xE | AreaSwitchCube | Cube-Shaped trigger object, activates arbitrary flag on contact |
+| 15 | 0xF | AreaSwitchSphere | Sphere-Shaped trigger object, activates arbitrary flag on contact |
+| 16 | 0x10 | AreaSwitchCylinder | Cylinder-Shaped trigger object, activates arbitrary flag on contact |
 | 17 | 0x11 | EnemyBuzzBlob ||
 | 18 | 0x12 | TagHolocaustChecker ||
 | 19 | 0x13 | AreaWarpHole ||
