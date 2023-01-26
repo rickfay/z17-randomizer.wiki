@@ -522,9 +522,9 @@
 | 519 |  |
 | 520 |  |
 | 521 |  |
-| 522 | Skip Hilda Text - Lorule Blacksmith |
-| 523 | Skip Hilda Text - ? |
-| 524 | Skip Hilda Text - ? |
+| 522 | Hilda Text - Lorule Blacksmith |
+| 523 | Hilda Text - Lorule Graveyard |
+| 524 | Hilda Text - Dark Ruins |
 | 525 | Skip Sahasrahla outside Link's House |
 | 526 |  |
 | 527 |  |
@@ -560,7 +560,7 @@
 | 557 | Chamber of Sages End - Oren |
 | 558 |  |
 | 559 |  |
-| 560 | Skip Hilda Text - ? |
+| 560 | Hilda Text - Skull Woods |
 | 561 |  |
 | 562 |  |
 | 563 |  |
@@ -620,7 +620,7 @@
 | 617 | Chamber of Sages End - Rosso<br />Rosso Portrait obtained |
 | 618 |  |
 | 619 |  |
-| 620 | Skip Hilda Text - ? |
+| 620 | Hilda Text - Misery Mire |
 | 621 |  |
 | 622 |  |
 | 623 |  |
