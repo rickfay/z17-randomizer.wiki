@@ -389,7 +389,7 @@
 | 386 | 0x182 | EnemyIceGimos ||
 | 387 | 0x183 | EnemyZazakku ||
 | 388 | 0x184 | EnemyZazakkuRed ||
-| 389 | 0x185 | EnemyBlackShueyes ||
+| 389 | 0x185 | EnemyBlackShueyes | Dharkstare |
 | 390 | 0x186 | EnemyFireMoldworm ||
 | 391 | 0x187 | MojBeltConveyor ||
 | 392 | 0x188 | MojWallBreakCave ||
