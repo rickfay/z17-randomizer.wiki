@@ -710,14 +710,14 @@
 | 707 |  |
 | 708 | Enables loading zone to Final Boss |
 | 709 |  |
-| 710 |  |
-| 711 |  |
-| 712 |  |
-| 713 |  |
-| 714 |  |
-| 715 |  |
-| 716 |  |
-| 717 |  |
+| 710 | Completed Lorule Castle Trial #1 |
+| 711 | Watched Trial's Door Cutscene #1 |
+| 712 | Completed Lorule Castle Trial #2 |
+| 713 | Watched Trial's Door Cutscene #2 |
+| 714 | Completed Lorule Castle Trial #3 |
+| 715 | Watched Trial's Door Cutscene #3 |
+| 716 | Completed Lorule Castle Trial #4 |
+| 717 | Watched Trial's Door Cutscene #4 |
 | 718 |  |
 | 719 |  |
 | 720 |  |
