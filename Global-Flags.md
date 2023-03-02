@@ -710,14 +710,14 @@
 | 707 |  |
 | 708 | Enables loading zone to Final Boss |
 | 709 |  |
-| 710 | Completed Lorule Castle Trial #1 |
-| 711 | Watched Trial's Door Cutscene #1 |
-| 712 | Completed Lorule Castle Trial #2 |
-| 713 | Watched Trial's Door Cutscene #2 |
-| 714 | Completed Lorule Castle Trial #3 |
-| 715 | Watched Trial's Door Cutscene #3 |
-| 716 | Completed Lorule Castle Trial #4 |
-| 717 | Watched Trial's Door Cutscene #4 |
+| 710 | LC Trials: Dark Arrghus defeated |
+| 711 | LC Trials Door Top-Right Square |
+| 712 | LC Trials: Dark Gigabari defeated |
+| 713 | LC Trials Door Bottom-Right Square|
+| 714 | LC Trials: Flaming Ball and Chain Soldier defeated |
+| 715 | LC Trials Door Top-Left Square |
+| 716 | LC Trials: Dark Moldorm defeated |
+| 717 | LC Trials Door Bottom-Left Square |
 | 718 |  |
 | 719 |  |
 | 720 |  |
