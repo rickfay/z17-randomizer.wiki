@@ -420,8 +420,8 @@
 | 417 |  |
 | 418 |  |
 | 419 |  |
-| 420 | Causes Loading Zone to Ganon Revival cutscene to appear in Hilda's Study |
-| 421 |  |
+| 420 | Set after Yuga 2 defeated. Causes Loading Zone to Ganon Revival cutscene to appear in Hilda's Study (until 510 is activated). |
+| 421 | Set after Yuga 2 defeated. |
 | 422 |  |
 | 423 |  |
 | 424 |  |
