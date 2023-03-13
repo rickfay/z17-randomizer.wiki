@@ -250,7 +250,7 @@
 | 247 |  |
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
-| 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut |
+| 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut<br />Behind Blacksmith Hint Ghost |
 | 251 | Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
 | 252 |  |
 | 253 |  |
@@ -320,7 +320,7 @@
 | 317 |  |
 | 318 |  |
 | 319 |  |
-| 320 | Shady Guy Trigger, places him and the Smooth Gem in Kakariko |
+| 320 | Shady Guy Trigger, places him and the Smooth Gem in Kakariko<br />Shady Guy Hint Ghost |
 | 321 | Skip Zora's Domain cutscene |
 | 322 | Skip Zora's Domain cutscene |
 | 323 | Street-Merchant's right item purchased (Smooth Gem in vanilla)<br />Enables trigger to give Oren the Smooth Gem |
@@ -510,7 +510,7 @@
 | 507 |  |
 | 508 |  |
 | 509 |  |
-| 510 | Opens Hyrule Portals<br />Activates Hyrule Castle Midway<br />Keeps Yuga 2 Boss Entrance Open<br />Removes Ganon Revival Loading Zone in Hilda's Study<br />Floating Island Hint Ghost<br />Graveyard Ledge Hint Ghost |
+| 510 | Opens Hyrule Portals<br />Activates Hyrule Castle Midway<br />Keeps Yuga 2 Boss Entrance Open<br />Removes Ganon Revival Loading Zone in Hilda's Study<br />Floating Island Hint Ghost<br />Graveyard Ledge Hint Ghost<br />Stylish Woman Hint Ghost<br />Eastern Ruins Cave Hint Ghost |
 | 511 |  |
 | 512 |  |
 | 513 |  |
