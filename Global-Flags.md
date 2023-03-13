@@ -902,7 +902,7 @@
 | 899 | Enable Quick Equip |
 | 900 |  |
 | 901 |  |
-| 902 | Enable StreetPass tree |
+| 902 | Enable StreetPass tree and nearby Hint Ghost |
 | 903 |  |
 | 904 |  |
 | 905 |  |
