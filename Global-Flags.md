@@ -510,7 +510,7 @@
 | 507 |  |
 | 508 |  |
 | 509 |  |
-| 510 | Opens Hyrule Portals<br />Activates Hyrule Castle Midway<br />Keeps Yuga 2 Boss Entrance Open<br />Removes Ganon Revival Loading Zone in Hilda's Study |
+| 510 | Opens Hyrule Portals<br />Activates Hyrule Castle Midway<br />Keeps Yuga 2 Boss Entrance Open<br />Removes Ganon Revival Loading Zone in Hilda's Study<br />Floating Island Hint Ghost |
 | 511 |  |
 | 512 |  |
 | 513 |  |
