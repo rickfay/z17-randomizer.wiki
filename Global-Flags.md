@@ -250,8 +250,8 @@
 | 247 |  |
 | 248 | Skip Yuga capturing Osfala |
 | 249 |  |
-| 250 | Yuga 1 Defeated<br />Activates Post-EP FieldLight20 cutscene<br />Rosso's pet rocks appear |
-| 251 | Set during Post-EP Cutscene in FieldLight20<br />Enables Wall Merging<br />Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear<br />Hint Ghost by Witch's Hut |
+| 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut |
+| 251 | Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
 | 252 |  |
 | 253 |  |
 | 254 |  |
