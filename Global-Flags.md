@@ -375,7 +375,7 @@
 | 372 | Pendant of Power picked up (does not add to inventory) |
 | 373 |  |
 | 374 |  |
-| 375 |  |
+| 375 | Has both Pendant of Power and Pendant of Wisdom.<br />Enables loading zone further into Lost Woods Maze.<br />Causes Irene to disappear from her broom. |
 | 376 |  |
 | 377 |  |
 | 378 |  |
@@ -637,7 +637,7 @@
 | 634 |  |
 | 635 |  |
 | 636 | Chamber of Sages Start - Irene<br />Irene Portrait obtained |
-| 637 | Chamber of Sages End - Irene<br /> |
+| 637 | Chamber of Sages End - Irene<br />Re-enables Bell text during fast travel. |
 | 638 |  |
 | 639 |  |
 | 640 | Skip Hilda Text - ? |
@@ -886,9 +886,9 @@
 | 883 |  |
 | 884 |  |
 | 885 |  |
-| 886 |  |
+| 886 | Controls first-time Bell text, if Bell is used at least once before Flag 375 is set. Missable otherwise. |
 | 887 |  |
-| 888 |  |
+| 888 | Controls first-time Bell text after Irene has been rescued. Requires Flag 375 to be set to be checked. |
 | 889 |  |
 | 890 |  |
 | 891 |  |
