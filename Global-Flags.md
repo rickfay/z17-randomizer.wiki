@@ -947,7 +947,7 @@
 | 944 | Death Mountain (Lorule) Weather Vane |
 | 945 |  |
 | 946 |  |
-| 947 |  |
+| 947 | Has given Premium Milk to Bouldering Guy |
 | 948 |  |
 | 949 |  |
 | 950 | Maiamai available for collection, activate Maiamai Map |
