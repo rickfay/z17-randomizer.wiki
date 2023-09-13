@@ -343,8 +343,8 @@
 | 340 | Margomill Defeated |
 | 341 |  |
 | 342 | Pendant of Wisdom picked up (does not add to inventory) |
-| 343 |  |
-| 344 |  |
+| 343 | Set after entering Rosso's House the first time (IndoorLight4) for the one-time cutscene. |
+| 344 | Set after receiving Power Glove from Rosso. Makes it possible to pick up his rocks. |
 | 345 |  |
 | 346 |  |
 | 347 |  |
@@ -952,7 +952,7 @@
 | 949 |  |
 | 950 | Maiamai available for collection, activate Maiamai Map |
 | 951 |  |
-| 952 |  |
+| 952 | Set after smashing all of Rosso's rocks when he walks out of his house. Changes his dialog inside house. |
 | 953 |  |
 | 954 |  |
 | 955 | Master Ore present on UI |
