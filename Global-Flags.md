@@ -974,7 +974,7 @@
 | 971 |  |
 | 972 |  |
 | 973 |  |
-| 974 |  |
+| 974 | Stylish Woman's House Unlocked |
 | 975 |  |
 | 976 | Lost Woods Heart Piece |
 | 977 |  |
