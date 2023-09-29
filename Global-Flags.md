@@ -601,15 +601,15 @@
 | 598 |  |
 | 599 | Skip Sand Rod return cutscene |
 | 600 | Skip Hilda Text - ? |
-| 601 |  |
+| 601 | Has rescued Jillo (Bullied Turtle) |
 | 602 |  |
 | 603 |  |
 | 604 |  |
-| 605 |  |
+| 605 | Has rescued Tallo (Wall Turtle) |
 | 606 |  |
 | 607 |  |
 | 608 |  |
-| 609 |  |
+| 609 | Has rescued Sabro (Flipped Turtle) |
 | 610 |  |
 | 611 |  |
 | 612 |  |
@@ -642,7 +642,7 @@
 | 639 |  |
 | 640 | Skip Hilda Text - ? |
 | 641 |  |
-| 642 |  |
+| 642 | Set when talking to Mama Turtle |
 | 643 |  |
 | 644 |  |
 | 645 |  |
