@@ -640,7 +640,7 @@
 | 637 | Chamber of Sages End - Irene<br />Re-enables Bell text during fast travel. |
 | 638 |  |
 | 639 |  |
-| 640 | Skip Hilda Text - ? |
+| 640 | Skip Hilda Text - Turtle Rock |
 | 641 |  |
 | 642 | Set when talking to Mama Turtle |
 | 643 | Has rescued Jillo (Bullied Turtle) |
