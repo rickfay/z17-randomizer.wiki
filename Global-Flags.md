@@ -910,9 +910,9 @@
 | 907 | Skip Monster Tail initial pickup cutscene |
 | 908 | Skip Monster Horn initial pickup cutscene |
 | 909 |  |
-| 910 |  |
-| 911 |  |
-| 912 |  |
+| 910 | Set after talking with the Bee Guy for the first time |
+| 911 | Set after giving the Bee Guy a Golden Bee |
+| 912 | Set after giving the Bee Guy a Golden Bee |
 | 913 | Set when Pouch is collected from Tree Stump<br />Spawns soldiers in FieldLight25 and FieldLight32 |
 | 914 |  |
 | 915 |  |
