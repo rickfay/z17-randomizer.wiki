@@ -911,7 +911,7 @@
 | 908 | Skip Monster Horn initial pickup cutscene |
 | 909 |  |
 | 910 | Set after talking with the Bee Guy for the first time |
-| 911 | Set after giving the Bee Guy a Golden Bee |
+| 911 | Set after giving the Bee Guy any Bee (regular or golden) |
 | 912 | Set after giving the Bee Guy a Golden Bee |
 | 913 | Set when Pouch is collected from Tree Stump<br />Spawns soldiers in FieldLight25 and FieldLight32 |
 | 914 |  |
