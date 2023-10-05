@@ -968,34 +968,34 @@
 | 965 | Skip Energy Potion initial pickup cutscene |
 | 966 |  |
 | 967 |  |
-| 968 |  |
-| 969 |  |
-| 970 |  |
-| 971 |  |
-| 972 |  |
-| 973 |  |
-| 974 | Stylish Woman's House Unlocked |
-| 975 |  |
-| 976 | Lost Woods Heart Piece |
-| 977 |  |
-| 978 |  |
-| 979 |  |
-| 980 |  |
-| 981 |  |
-| 982 |  |
-| 983 |  |
-| 984 |  |
-| 985 |  |
-| 986 |  |
-| 987 |  |
-| 988 |  |
-| 989 |  |
-| 990 |  |
-| 991 |  |
-| 992 |  |
-| 993 |  |
-| 994 |  |
-| 995 |  |
+| 968 | Heart Piece - Misery Mire Ledge |
+| 969 | Heart Piece - ??? |
+| 970 | Heart Piece - Eastern Ruins Pegs |
+| 971 | Heart Piece - Blacksmith Ledge |
+| 972 | Heart Piece - ??? |
+| 973 | Heart Piece - Sanctuary Sewers |
+| 974 | Heart Piece - Stylish Woman, also unlocks her house |
+| 975 | Heart Piece - Spectacle Rock |
+| 976 | Heart Piece - Lost Woods |
+| 977 | Heart Piece - Kakariko Well |
+| 978 | Heart Piece - Waterfall Cave |
+| 979 | Heart Piece - Eastern Ruins Cave |
+| 980 | Heart Piece - ??? |
+| 981 | Heart Piece - Blacksmith Cave |
+| 982 | Heart Piece - Floating Island |
+| 983 | Heart Piece - Southern Ruins Pillars |
+| 984 | Heart Piece - Turtle Rock Balcony |
+| 985 | Heart Piece - Swamp Cave |
+| 986 | Heart Piece - Dark Maze |
+| 987 | Heart Piece - ??? |
+| 988 | Heart Piece - Destroyed House |
+| 989 | Heart Piece - n-Shaped House |
+| 990 | Heart Piece - Graveyard Ledge Cave |
+| 991 | Heart Piece - ??? |
+| 992 | Heart Piece - Hyrule Castle Rocks |
+| 993 | Heart Piece - ??? |
+| 994 | Heart Piece - ??? |
+| 995 | Heart Piece - Fire Cave |
 | 996 | Set when the Maiamai under the rock on Woman's House is collected. |
 | 997 |  |
 | 998 |  |
