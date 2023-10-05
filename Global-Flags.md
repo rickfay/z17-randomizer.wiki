@@ -964,7 +964,7 @@
 | 961 |  |
 | 962 |  |
 | 963 |  |
-| 964 |  |
+| 964 | Becomes set when entering a Portal and unset immediately after exiting. Presumably this controls lighting/shaders/etc. while travelling. Forcing this flag to remain on creates the "Night Mode" effect. |
 | 965 | Skip Energy Potion initial pickup cutscene |
 | 966 |  |
 | 967 |  |
