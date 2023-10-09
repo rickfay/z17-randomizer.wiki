@@ -1001,7 +1001,7 @@
 | 998 |  |
 | 999 |  |
 | 1000 | Indicates all 100 Maiamai turned in, plays `Kinsta_move` mini-cutscene after leaving cave which sets 1001 |
-| 1001 | Replaces Mother Maiamai with 73rd Maiamai |
+| 1001 | Replaces Mother Maiamai with 72nd Maiamai |
 | 1002 |  |
 | 1003 |  |
 | 1004 |  |
