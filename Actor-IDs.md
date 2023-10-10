@@ -322,8 +322,8 @@
 | 319 | 0x13F | EnemySandBossChild ||
 | 320 | 0x140 | ObjScarecrow ||
 | 321 | 0x141 | EnemyBombZako ||
-| 322 | 0x142 | ObjFruitEscape ||
-| 323 | 0x143 | ObjFruitStop ||
+| 322 | 0x142 | ObjFruitEscape | Scoot Fruit (shop) |
+| 323 | 0x143 | ObjFruitStop | Foul Fruit (shop) |
 | 324 | 0x144 | ObjGtEvHintGlasses ||
 | 325 | 0x145 | NpcBirdLift ||
 | 326 | 0x146 | MojWallBreakBigM ||
