@@ -252,7 +252,7 @@
 | 249 |  |
 | 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut<br />Behind Blacksmith Hint Ghost |
 | 251 | Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
-| 252 |  |
+| 252 | Set once player has the Pendants of Power & Wisdom.<br />Causes Sahasrahla trigger upon exiting dungeon, which sets Flag 375. |
 | 253 |  |
 | 254 |  |
 | 255 |  |
@@ -306,7 +306,7 @@
 | 303 |  |
 | 304 |  |
 | 305 |  |
-| 306 |  |
+| 306 | Pendant of Power obtained |
 | 307 |  |
 | 308 |  |
 | 309 |  |
@@ -346,7 +346,7 @@
 | 343 | Set after entering Rosso's House the first time (IndoorLight4) for the one-time cutscene. |
 | 344 | Set after receiving Power Glove from Rosso. Makes it possible to pick up his rocks. |
 | 345 |  |
-| 346 |  |
+| 346 | Pendant of Wisdom obtained |
 | 347 |  |
 | 348 |  |
 | 349 |  |
