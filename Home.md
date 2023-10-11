@@ -1,1 +1,1 @@
-Welcome to the z17-randomizer wiki!
+Welcome to the A Link Between Worlds Randomizer Wiki!
