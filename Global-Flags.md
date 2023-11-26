@@ -1,7 +1,7 @@
 | Flag | Effect(s) when Enabled |
 | --- | --- |
 | 0 |  |
-| 1 |  |
+| 1 | Set during the Demo1 cutscene. |
 | 2 |  |
 | 3 |  |
 | 4 |  |
@@ -110,7 +110,7 @@
 | 107 | Spawn enemies |
 | 108 |  |
 | 109 |  |
-| 110 | Post Sanctuary |
+| 110 | Post Sanctuary<br />Set during the Demo2 cutscene. |
 | 111 |  |
 | 112 |  |
 | 113 |  |
@@ -250,7 +250,7 @@
 | 247 |  |
 | 248 | Set the first time the player fights Yuga in Eastern Palace. This flag is checked to indicate if the player is retrying the fight after a failed first attempt, in which case Yuga has less dialog and won't be shown capturing Osfala. |
 | 249 |  |
-| 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut<br />Behind Blacksmith Hint Ghost |
+| 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut<br />Behind Blacksmith Hint Ghost<br />Set during the Demo3 cutscene. |
 | 251 | Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
 | 252 | Set once player has the Pendants of Power & Wisdom.<br />Causes Sahasrahla trigger upon exiting dungeon, which sets Flag 375. |
 | 253 |  |
@@ -430,7 +430,7 @@
 | 427 |  |
 | 428 |  |
 | 429 |  |
-| 430 | Needs to be set to prevent Chamber of Sages softlock from early Lorule |
+| 430 | Needs to be set to prevent Chamber of Sages softlock from early Lorule. Set during the Demo4 cutscene. |
 | 431 |  |
 | 432 |  |
 | 433 |  |
@@ -718,11 +718,11 @@
 | 715 | LC Trials Door Top-Left Square |
 | 716 | LC Trials: Dark Moldorm defeated |
 | 717 | LC Trials Door Bottom-Left Square |
-| 718 |  |
+| 718 | Final Boss fight flag, gets set when the fight begins and unset if the player dies. Set during the Demo6 cutscene. |
 | 719 |  |
 | 720 |  |
 | 721 |  |
-| 722 |  |
+| 722 | Set during the Demo7 cutscene. |
 | 723 |  |
 | 724 |  |
 | 725 |  |
@@ -730,7 +730,7 @@
 | 727 |  |
 | 728 |  |
 | 729 |  |
-| 730 | Credits - Show/Hide actors for display in the credits sequence |
+| 730 | Credits - Show/Hide actors for display in the credits sequence.<br />Set during the Demo9 cutscene. |
 | 731 |  |
 | 732 |  |
 | 733 |  |
