@@ -11,9 +11,9 @@ Loading Zone objects change the game scene when Link touches them. Multiple type
 
 # Arguments
 
-### Arg 0
+### Arg 0 - Spawn Point
 
-Corresponds to the spawn point (`ID`: 7)
+Corresponds to the Spawn Point (`ID`: 7) of the destination Course and Stage.
 
 ### Arg 1 - Loading Zone Type
 
@@ -31,9 +31,13 @@ Corresponds to the spawn point (`ID`: 7)
 | 9 | Fake Down Stairs | Plays a stair climbing sound but Link does not actually descend any stairs |
 
 
-### Arg 2
+### Arg 2 - Type
 
-Unclear, seems to usually be 1 except for Portals.
+This is always set to 1, except for Portals.
+
+For Portals, it determines the visual appearance, size, shape, and angle of the Portal and its underlying loading zone.
+- Odd numbered Portals (1, 3, 5, 7, 9, and 11) can be found in Lorule, have a white light effect, and (are intended to) lead to Hyrule.
+- Even numbered Portals (2, 4, 6, 8, and 10) can be found in Hyrule, have a dark fog gushing out the bottom, and (are intended to) lead to Lorule.
 
 ### Arg 3
 
