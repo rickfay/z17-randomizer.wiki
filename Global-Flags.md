@@ -248,7 +248,7 @@
 | 245 |  |
 | 246 | Skips Irene Triggers, opens Hyrule Hotfoot, spawns certain enemies |
 | 247 |  |
-| 248 | Skip Yuga capturing Osfala |
+| 248 | Set the first time the player fights Yuga in Eastern Palace. This flag is checked to indicate if the player is retrying the fight after a failed first attempt, in which case Yuga has less dialog and won't be shown capturing Osfala. |
 | 249 |  |
 | 250 | Yuga 1 Defeated<br />Enables Wall Merging<br />Activates Post-EP FieldLight20 cutscene<br />Unlocks Rosso's House<br />Rosso's pet rocks appear<br />Hint Ghost by Witch's Hut<br />Behind Blacksmith Hint Ghost |
 | 251 | Corrects camera in Post-EP FieldLight18 cutscene<br />Irene Triggers appear<br />Pouch appears<br />Lots of enemies appear/disappear |
