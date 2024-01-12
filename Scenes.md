@@ -16,7 +16,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | FieldLight2 | Outside Rosso's House |
 | FieldLight3 | West Death Mountain |
 | FieldLight4 | East Death Mountain |
-| FieldLight5 | Death Mountain Treasure Dungeon |
+| FieldLight5 | Death Mountain Mini-Dungeon |
 | FieldLight6 | Moldorm Cave Entrance |
 | FieldLight7 | Zora's Domain Entrance |
 | FieldLight8 | Twin Paths to Lost Woods |
@@ -24,7 +24,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | FieldLight10 | Small Pond |
 | FieldLight11 | Sanctuary Exterior |
 | FieldLight12 | Sanctuary Graveyard |
-| FieldLight13 | Sanctuary Treasure Dungeon |
+| FieldLight13 | River Mini-Dungeon |
 | FieldLight14 | Outside Witch's Hut |
 | FieldLight15 | Zora's Domain South |
 | FieldLight16 | Kakariko Village |
@@ -45,7 +45,7 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | FieldLight31 | Desert |
 | FieldLight32 | Haunted Grove South |
 | FieldLight33 | Southern Ruins |
-| FieldLight34 | Master Sword |
+| FieldLight34 | Master Sword Pedestal |
 | FieldLight35 | Lake Hylia |
 | FieldLight36 | Hyrule Hotfoot |
 | FieldLight37 | Portal to Misery Mire |
@@ -96,10 +96,10 @@ These maps show how _most_ of the FieldLight and FieldDark areas are layed out. 
 | FieldDark32 | Haunted Grove |
 | FieldDark33 | Southern Ruins |
 | FieldDark34 | ALttP Under Bridge Assets ? |
-| FieldDark35 | Lake Lolia |
-| FieldDark36 | Lorule Coldfoot |
+| FieldDark35 | Lorule Lake |
+| FieldDark36 | Lorule Hotfoot |
 | FieldDark37 | Misery Mire Entrance |
-| FieldDark38 | Octoball Derby Minigame |
+| FieldDark38 | Octoball Derby (Minigame) |
 | FieldDark39 | Rupee Rush Minigame |
 | FieldDark40 | South East Corner |
 | FieldDark41 | ALttP Lost Woods Assets ? |
@@ -310,7 +310,7 @@ Note: This dungeon is very out of order.
 | IndoorDark5 | Hilda's Study |
 | DungeonBoss1 | Throne Room |
 
-# Treasure Dungeons
+# Mini-Dungeons
 
 ## Hyrule
 
@@ -327,7 +327,7 @@ Note: This dungeon is very out of order.
 | Name | Description |
 | --- | --- |
 | AttractionDark1 | Pegasus Boots Dungeon |
-| AttractionDark2 | Lorule Sanctuary (not a Treasure Dungeon) |
+| AttractionDark2 | Lorule Sanctuary |
 | AttractionDark3 | Sand Rod Dungeon |
 
 # Treacherous Tower
