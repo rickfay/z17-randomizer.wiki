@@ -969,7 +969,7 @@
 | 966 |  |
 | 967 |  |
 | 968 | Heart Piece - Misery Mire Ledge |
-| 969 | Heart Piece - ??? |
+| 969 | Heart Piece - Hyrule Hotfoot 65s |
 | 970 | Heart Piece - Eastern Ruins Pegs |
 | 971 | Heart Piece - Blacksmith Ledge |
 | 972 | Heart Piece - ??? |
