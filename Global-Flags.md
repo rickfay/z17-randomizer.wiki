@@ -956,9 +956,9 @@
 | 953 |  |
 | 954 |  |
 | 955 | Master Ore present on UI |
-| 956 |  |
-| 957 |  |
-| 958 |  |
+| 956 | Treacherous Tower Easy completed flag (gets unset?) |
+| 957 | Treacherous Tower Beginner completed flag (gets unset?) |
+| 958 | Treacherous Tower Advanced completed flag (gets unset?) |
 | 959 |  |
 | 960 | Skip Blacksmith's Wife cutscenes after Eastern Palace |
 | 961 |  |
