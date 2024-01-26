@@ -994,7 +994,7 @@
 | 991 | Heart Piece - ??? |
 | 992 | Heart Piece - Hyrule Castle Rocks |
 | 993 | Heart Piece - ??? |
-| 994 | Heart Piece - ??? |
+| 994 | Heart Piece - Treacherous Tower |
 | 995 | Heart Piece - Fire Cave |
 | 996 | Set when the Maiamai under the rock on Woman's House is collected. |
 | 997 |  |
