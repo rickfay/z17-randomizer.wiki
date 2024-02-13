@@ -210,7 +210,7 @@
 | 207 |  |
 | 208 |  |
 | 209 |  |
-| 210 | Skip Ravio giving Bracelet after Sanctuary\nRemoves Sanctuary Doors|
+| 210 | Skip Ravio giving Bracelet after Sanctuary<br />Removes Sanctuary Doors|
 | 211 |  |
 | 212 |  |
 | 213 |  |
