@@ -224,7 +224,7 @@
 | 221 |  |
 | 222 | Skip Hyrule Castle Events |
 | 223 | Skip Hyrule Castle Events |
-| 224 | Skip Zelda Dialogue |
+| 224 | Zelda gives Charm dialogue<br />Opens Sahasrahla's House left door|
 | 225 | Correct Field Music |
 | 226 |  |
 | 227 |  |
