@@ -904,7 +904,7 @@
 | 901 |  |
 | 902 | Enable StreetPass tree and nearby Hint Ghost |
 | 903 |  |
-| 904 |  |
+| 904 | Set after challenging Gramps to battle for the first time. Changes dialog on repeat fights. |
 | 905 |  |
 | 906 | Skip Monster Guts initial pickup cutscene |
 | 907 | Skip Monster Tail initial pickup cutscene |
@@ -997,7 +997,7 @@
 | 994 | Heart Piece - Treacherous Tower |
 | 995 | Heart Piece - Fire Cave |
 | 996 | Set when the Maiamai under the rock on Woman's House is collected. |
-| 997 |  |
+| 997 | Set after defeating Gramps and listening to him explain why the reward for defeating him is so modest. Skips that dialog on repeat fights. |
 | 998 |  |
 | 999 |  |
 | 1000 | Indicates all 100 Maiamai turned in, plays `Kinsta_move` mini-cutscene after leaving cave which sets 1001 |
