@@ -112,7 +112,6 @@
 | 110 | 0x6E | MassTree ||
 | 111 | 0x6F | MassTreeD ||
 | 112 | 0x70 | MojSwitchCandle ||
-| 112 | 0x70 | MapFloatRoom ||
 | 113 | 0x71 | MojDoorSwitch | Door opens in reaction to switch |
 | 114 | 0x72 | MassTreeSmall ||
 | 115 | 0x73 | MojWindS ||
