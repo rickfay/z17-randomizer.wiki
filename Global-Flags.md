@@ -348,7 +348,7 @@
 | 345 |  |
 | 346 | Pendant of Wisdom obtained |
 | 347 |  |
-| 348 |  |
+| 348 | Moldorm Cave Rocks |
 | 349 |  |
 | 350 |  |
 | 351 |  |
@@ -610,7 +610,7 @@
 | 607 |  |
 | 608 |  |
 | 609 |  |
-| 610 |  |
+| 610 | Ice Gimos guarding Ice Ruins Entrance |
 | 611 |  |
 | 612 |  |
 | 613 |  |
@@ -887,7 +887,7 @@
 | 884 |  |
 | 885 |  |
 | 886 | Controls first-time Bell text, if Bell is used at least once before Flag 375 is set. Missable otherwise. |
-| 887 |  |
+| 887 | Fortune-Teller Cave Big Rock |
 | 888 | Controls first-time Bell text after Irene has been rescued. Requires Flag 375 to be set to be checked. |
 | 889 |  |
 | 890 |  |
@@ -898,7 +898,7 @@
 | 895 |  |
 | 896 |  |
 | 897 | Unlocks Big Cucco |
-| 898 |  |
+| 898 | Rosso Cave Peg |
 | 899 | Enable Quick Equip |
 | 900 |  |
 | 901 |  |
@@ -909,7 +909,7 @@
 | 906 | Skip Monster Guts initial pickup cutscene |
 | 907 | Skip Monster Tail initial pickup cutscene |
 | 908 | Skip Monster Horn initial pickup cutscene |
-| 909 |  |
+| 909 | Blacksmith Cave Big Rock |
 | 910 | Set after talking with the Bee Guy for the first time |
 | 911 | Set after giving the Bee Guy any Bee (regular or golden) |
 | 912 | Set after giving the Bee Guy a Golden Bee |
